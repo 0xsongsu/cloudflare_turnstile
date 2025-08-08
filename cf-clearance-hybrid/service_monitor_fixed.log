@@ -1,0 +1,29 @@
+[0;32m🚀 Starting CF Clearance Hybrid System[0m
+[1;33m📦 Installing Node.js dependencies...[0m
+
+up to date, audited 467 packages in 1s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[1;33m📦 Installing Go dependencies...[0m
+[0;32m🎯 Starting orchestrator...[0m
+2025/08/08 22:18:06 🚀 Starting CF Clearance Orchestrator...
+2025/08/08 22:18:06 Starting worker manager with 5 initial workers
+2025/08/08 22:18:06 Worker worker-1 started (PID: 4449)
+2025/08/08 22:18:06 ✅ Spawned worker: worker-1
+2025/08/08 22:18:06 Worker worker-2 started (PID: 4450)
+2025/08/08 22:18:06 ✅ Spawned worker: worker-2
+2025/08/08 22:18:06 Worker worker-3 started (PID: 4451)
+2025/08/08 22:18:06 ✅ Spawned worker: worker-3
+2025/08/08 22:18:06 Worker worker-4 started (PID: 4452)
+2025/08/08 22:18:06 ✅ Spawned worker: worker-4
+2025/08/08 22:18:06 Worker worker-5 started (PID: 4453)
+2025/08/08 22:18:06 ✅ Spawned worker: worker-5
+2025/08/08 22:18:06 ✅ Orchestrator started on port 3000
+2025/08/08 22:18:06 📊 Workers: min=5, max=10
+2025/08/08 22:18:06 🌐 Browsers per worker: 4
+2025/08/08 22:18:06 💾 Max concurrent requests: 40
+2025/08/08 22:18:06 Failed to start API server: listen tcp :3000: bind: address already in use
+exit status 1

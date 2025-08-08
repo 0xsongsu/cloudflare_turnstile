@@ -1,0 +1,358 @@
+[0;32m🚀 Starting CF Clearance Hybrid System[0m
+[1;33m📦 Installing Node.js dependencies...[0m
+
+up to date, audited 467 packages in 657ms
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[1;33m📦 Installing Go dependencies...[0m
+[0;32m🎯 Starting orchestrator...[0m
+2025/08/08 21:55:43 🚀 Starting CF Clearance Orchestrator...
+2025/08/08 21:55:43 Starting worker manager with 4 initial workers
+2025/08/08 21:55:43 Worker worker-1 started (PID: 96568)
+2025/08/08 21:55:43 ✅ Spawned worker: worker-1
+2025/08/08 21:55:43 Worker worker-2 started (PID: 96569)
+2025/08/08 21:55:43 ✅ Spawned worker: worker-2
+2025/08/08 21:55:43 Worker worker-3 started (PID: 96570)
+2025/08/08 21:55:43 ✅ Spawned worker: worker-3
+2025/08/08 21:55:43 Worker worker-4 started (PID: 96571)
+2025/08/08 21:55:43 ✅ Spawned worker: worker-4
+2025/08/08 21:55:43 ✅ Orchestrator started on port 3000
+2025/08/08 21:55:43 📊 Workers: min=4, max=12
+2025/08/08 21:55:43 🌐 Browsers per worker: 3
+2025/08/08 21:55:43 💾 Max concurrent requests: 36
+2025/08/08 21:55:43 [worker-4] info: Worker worker-4 started with browser limit: 3
+2025/08/08 21:55:43 [worker-1] info: Worker worker-1 started with browser limit: 3
+2025/08/08 21:55:43 [worker-3] info: Worker worker-3 started with browser limit: 3
+2025/08/08 21:55:43 [worker-2] info: Worker worker-2 started with browser limit: 3
+2025/08/08 21:55:43 [worker-1] info: Worker worker-1 initializing...
+2025/08/08 21:55:43 [worker-1] info: Initializing browser for worker-1...
+2025/08/08 21:55:43 [worker-4] info: Worker worker-4 initializing...
+2025/08/08 21:55:43 [worker-4] info: Initializing browser for worker-4...
+2025/08/08 21:55:43 [worker-3] info: Worker worker-3 initializing...
+2025/08/08 21:55:43 [worker-3] info: Initializing browser for worker-3...
+2025/08/08 21:55:43 [worker-2] info: Worker worker-2 initializing...
+2025/08/08 21:55:43 [worker-2] info: Initializing browser for worker-2...
+2025/08/08 21:55:46 [worker-2] info: Browser initialized successfully
+2025/08/08 21:55:46 [worker-1] info: Browser initialized successfully
+2025/08/08 21:55:46 [worker-3] info: Browser initialized successfully
+2025/08/08 21:55:46 [worker-4] info: Browser initialized successfully
+[GIN] 2025/08/08 - 21:56:02 | 200 |      66.375µs |             ::1 | GET      "/health"
+[GIN] 2025/08/08 - 21:56:11 | 200 |     103.292µs |             ::1 | GET      "/api/monitor"
+2025/08/08 21:56:13 [worker-3] info: Processing task task_1754661373592271000_4
+2025/08/08 21:56:13 [worker-1] info: Processing task task_1754661373592258000_1
+2025/08/08 21:56:13 [worker-4] info: Processing task task_1754661373592258000_2
+2025/08/08 21:56:13 [worker-2] info: Processing task task_1754661373592264000_3
+2025/08/08 21:56:13 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:13 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:13 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 21:56:13 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:13 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:13 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:13 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:13 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 21:56:13 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:13 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:13 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 21:56:13 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 21:56:21 [worker-3] info: Task completed, result type: string
+2025/08/08 21:56:21 [worker-3] info: Task task_1754661373592271000_4 completed in 7694ms
+2025/08/08 21:56:21 [worker-3] info: Processing task task_1754661373592305000_6
+2025/08/08 21:56:21 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:21 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:21 [worker-3] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 21:56:21 | 200 |  7.822469709s |             ::1 | POST     "/"
+2025/08/08 21:56:21 [worker-1] info: Task completed, result type: string
+2025/08/08 21:56:21 [worker-1] info: Task task_1754661373592258000_1 completed in 7830ms
+[GIN] 2025/08/08 - 21:56:21 | 200 |  7.833068917s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:21 [worker-1] info: Processing task task_1754661373592278000_5
+2025/08/08 21:56:21 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:21 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:21 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 21:56:22 [worker-2] info: Task completed, result type: string
+2025/08/08 21:56:22 [worker-2] info: Task task_1754661373592264000_3 completed in 8493ms
+[GIN] 2025/08/08 - 21:56:22 | 200 |  8.495109709s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:22 [worker-2] info: Processing task task_1754661373592335000_7
+2025/08/08 21:56:22 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:22 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:22 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 21:56:22 [worker-4] info: Task completed, result type: string
+2025/08/08 21:56:22 [worker-4] info: Task task_1754661373592258000_2 completed in 9048ms
+[GIN] 2025/08/08 - 21:56:22 | 200 |  9.050635708s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:22 [worker-4] info: Processing task task_1754661373592363000_8
+2025/08/08 21:56:22 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:22 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:22 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 21:56:26 [worker-2] info: Task completed, result type: string
+2025/08/08 21:56:26 [worker-2] info: Task task_1754661373592335000_7 completed in 4303ms
+[GIN] 2025/08/08 - 21:56:26 | 200 | 12.812093542s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:26 [worker-2] info: Processing task task_1754661373592369000_9
+2025/08/08 21:56:26 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:26 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:26 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 21:56:26 [worker-1] info: Task completed, result type: string
+2025/08/08 21:56:26 [worker-1] info: Task task_1754661373592278000_5 completed in 5315ms
+[GIN] 2025/08/08 - 21:56:26 | 200 | 13.150204875s |             ::1 | POST     "/"
+2025/08/08 21:56:26 [worker-1] info: Processing task task_1754661373592456000_10
+2025/08/08 21:56:26 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:26 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:26 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 21:56:27 [worker-3] info: Task completed, result type: string
+2025/08/08 21:56:27 [worker-3] info: Task task_1754661373592305000_6 completed in 5928ms
+[GIN] 2025/08/08 - 21:56:27 | 200 | 13.752743458s |             ::1 | POST     "/"
+2025/08/08 21:56:27 [worker-4] info: Task completed, result type: string
+2025/08/08 21:56:27 [worker-4] info: Task task_1754661373592363000_8 completed in 4708ms
+[GIN] 2025/08/08 - 21:56:27 | 200 |  13.75967675s |             ::1 | POST     "/"
+2025/08/08 21:56:30 [worker-2] info: Task completed, result type: string
+2025/08/08 21:56:30 [worker-2] info: Task task_1754661373592369000_9 completed in 4243ms
+[GIN] 2025/08/08 - 21:56:30 | 200 |     17.05622s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:30 [worker-1] info: Task completed, result type: string
+2025/08/08 21:56:30 [worker-1] info: Task task_1754661373592456000_10 completed in 4076ms
+[GIN] 2025/08/08 - 21:56:30 | 200 | 17.227130084s |             ::1 | POST     "/"
+2025/08/08 21:56:37 [worker-3] info: Processing task task_1754661397753077000_11
+2025/08/08 21:56:37 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:37 [worker-2] info: Processing task task_1754661397753164000_12
+2025/08/08 21:56:37 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:37 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:37 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 21:56:37 [worker-4] info: Processing task task_1754661397753173000_13
+2025/08/08 21:56:37 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:37 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:37 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 21:56:37 [worker-1] info: Processing task task_1754661397753232000_14
+2025/08/08 21:56:37 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:37 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:37 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 21:56:37 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:37 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 21:56:42 [worker-2] info: Task completed, result type: string
+2025/08/08 21:56:42 [worker-2] info: Task task_1754661397753164000_12 completed in 4454ms
+[GIN] 2025/08/08 - 21:56:42 | 200 |  4.456629834s |             ::1 | POST     "/"
+2025/08/08 21:56:42 [worker-2] info: Processing task task_1754661397753235000_15
+2025/08/08 21:56:42 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:42 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:42 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 21:56:42 [worker-3] info: Task completed, result type: string
+2025/08/08 21:56:42 [worker-3] info: Task task_1754661397753077000_11 completed in 4498ms
+[GIN] 2025/08/08 - 21:56:42 | 200 |  4.513037875s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:42 [worker-3] info: Processing task task_1754661397753306000_16
+2025/08/08 21:56:42 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:42 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:42 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 21:56:42 [worker-1] info: Task completed, result type: string
+2025/08/08 21:56:42 [worker-1] info: Task task_1754661397753232000_14 completed in 4514ms
+[GIN] 2025/08/08 - 21:56:42 | 200 |   4.51511625s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:42 [worker-1] info: Processing task task_1754661397753359000_17
+2025/08/08 21:56:42 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:42 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:42 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 21:56:43 [worker-4] info: Task completed, result type: string
+2025/08/08 21:56:43 [worker-4] info: Task task_1754661397753173000_13 completed in 5252ms
+[GIN] 2025/08/08 - 21:56:43 | 200 |  5.252932375s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-4] info: Processing task task_1754661397753472000_18
+2025/08/08 21:56:43 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 21:56:43 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 21:56:43 📈 High load (91%), scaling up...
+2025/08/08 21:56:43 Worker worker-5 started (PID: 97107)
+2025/08/08 21:56:43 ✅ Spawned worker: worker-5
+2025/08/08 21:56:43 [worker-5] info: Worker worker-5 started with browser limit: 3
+2025/08/08 21:56:43 [worker-5] info: Worker worker-5 initializing...
+2025/08/08 21:56:43 [worker-5] info: Initializing browser for worker-5...
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397753633000_19
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397753633000_19 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.672771209s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760731000_20
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760731000_20 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |     5.666253s |             ::1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760776000_21
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760776000_21 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.666970834s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760811000_22
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760811000_22 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.668931958s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760811000_23
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760811000_23 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760833000_24
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.669055708s |             ::1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760833000_24 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.669103666s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760911000_25
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760911000_25 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.669185666s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397760983000_26
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397760983000_26 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.669202166s |       127.0.0.1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397761135000_27
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397761135000_27 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |     5.671144s |             ::1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397761435000_28
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397761435000_28 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.670781917s |             ::1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397761530000_29
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397761530000_29 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.670766458s |             ::1 | POST     "/"
+2025/08/08 21:56:43 [worker-5] info: Processing task task_1754661397761834000_30
+2025/08/08 21:56:43 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 21:56:43 [worker-5] error: Task task_1754661397761834000_30 failed: Browser not initialized
+2025/08/08 21:56:43 [worker-5] error: Stack trace: Error: Browser not initialized
+    at processTask (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:90:15)
+    at Interface.<anonymous> (/Users/songsu/Documents/cf-clearance-scraper/cf-clearance-hybrid/worker/src/worker.js:173:42)
+    at Interface.emit (node:events:519:28)
+    at [_onLine] [as _onLine] (node:internal/readline/interface:417:12)
+    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:611:22)
+    at Socket.ondata (node:internal/readline/interface:244:23)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+[GIN] 2025/08/08 - 21:56:43 | 500 |  5.671384458s |             ::1 | POST     "/"
+2025/08/08 21:56:44 [worker-5] info: Browser initialized successfully
+2025/08/08 21:56:47 [worker-3] info: Task completed, result type: string
+2025/08/08 21:56:47 [worker-3] info: Task task_1754661397753306000_16 completed in 5230ms
+[GIN] 2025/08/08 - 21:56:47 | 200 |  9.743875292s |             ::1 | POST     "/"
+2025/08/08 21:56:47 [worker-4] info: Task completed, result type: string
+2025/08/08 21:56:47 [worker-4] info: Task task_1754661397753472000_18 completed in 4522ms
+[GIN] 2025/08/08 - 21:56:47 | 200 |  9.775797209s |             ::1 | POST     "/"
+2025/08/08 21:56:47 [worker-1] info: Task completed, result type: string
+2025/08/08 21:56:47 [worker-2] info: Task completed, result type: string
+2025/08/08 21:56:47 [worker-1] info: Task task_1754661397753359000_17 completed in 5436ms
+2025/08/08 21:56:47 [worker-2] info: Task task_1754661397753235000_15 completed in 5459ms
+[GIN] 2025/08/08 - 21:56:47 | 200 |  9.951003208s |             ::1 | POST     "/"
+[GIN] 2025/08/08 - 21:56:47 | 200 |  9.950901791s |       127.0.0.1 | POST     "/"
+2025/08/08 21:57:13 📉 Low load (0%), scaling down...
+signal: killed

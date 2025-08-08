@@ -1,0 +1,41 @@
+server:
+  port: 3000
+  read_timeout: 120s
+  write_timeout: 120s
+  max_request_size: 10MB
+
+worker:
+  min_workers: 3
+  max_workers: 12
+  browsers_per_worker: 2
+  max_memory_mb: 4096
+  restart_threshold_mb: 3500
+  health_check_interval: 10s
+  startup_timeout: 30s
+  node_path: "../worker"
+
+queue:
+  max_size: 1000
+  timeout_seconds: 45
+  cleanup_interval: 3s
+  priorities:
+    premium: 1
+    normal: 5
+    low: 10
+
+scaling:
+  scale_up_threshold: 60  # CPU or queue usage %
+  scale_down_threshold: 20
+  scale_check_interval: 15s
+  cooldown_period: 30s
+
+monitoring:
+  enable_metrics: true
+  metrics_port: 9090
+  enable_websocket: true
+  websocket_path: "/ws"
+
+logging:
+  level: "info"
+  format: "json"
+  file: "orchestrator.log"

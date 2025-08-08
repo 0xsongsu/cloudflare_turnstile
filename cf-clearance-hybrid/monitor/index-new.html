@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CF Clearance Scraper 监控面板</title>
+    
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/responsive-grid.css">
+    
+    <!-- Legacy Styles (temporary compatibility) -->
+    <style>
+        /* Temporary styles to maintain visual compatibility while transitioning */
+        .header {
+            text-align: center;
+            margin-bottom: var(--spacing-3xl);
+            color: var(--color-text-inverse);
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: var(--font-size-4xl);
+            font-weight: var(--font-weight-bold);
+            margin-bottom: var(--spacing-md);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header-controls {
+            position: absolute;
+            top: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        @media (max-width: 768px) {
+            .header-controls {
+                position: static;
+                justify-content: center;
+                margin-top: var(--spacing-lg);
+            }
+        }
+
+        .card {
+            background: var(--color-background-surface);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+            box-shadow: var(--shadow-glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--color-border-light);
+            animation: slideInUp var(--duration-normal) var(--ease-out);
+        }
+
+        .card h3 {
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-lg);
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-semibold);
+            display: flex;
+            align-items: center;
+        }
+
+        .card h3 .icon {
+            margin-right: var(--spacing-sm);
+            font-size: var(--font-size-2xl);
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-lg);
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: var(--spacing-lg);
+            background: var(--color-background-overlay);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border-medium);
+            transition: var(--transition-normal);
+        }
+
+        .stat-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stat-value {
+            font-size: var(--font-size-3xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .stat-label {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: var(--font-weight-medium);
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: var(--radius-full);
+            margin-right: var(--spacing-sm);
+            animation: pulse 2s infinite;
+        }
+
+        .status-running { background-color: var(--color-success); }
+        .status-warning { background-color: var(--color-warning); }
+        .status-error { background-color: var(--color-error); }
+
+        .progress-bar {
+            background: var(--color-border-medium);
+            border-radius: var(--radius-lg);
+            height: 8px;
+            margin-top: var(--spacing-md);
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--color-success), var(--color-success-light));
+            border-radius: var(--radius-lg);
+            transition: width var(--transition-normal);
+        }
+
+        .table-container {
+            background: var(--color-background-surface);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+            max-height: 500px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-glass);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: var(--spacing-md);
+        }
+
+        th, td {
+            padding: var(--spacing-md);
+            text-align: left;
+            border-bottom: 1px solid var(--color-border-medium);
+        }
+
+        th {
+            background: var(--color-background-overlay);
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-text-primary);
+            font-size: var(--font-size-sm);
+        }
+
+        .btn {
+            background: var(--color-background-primary);
+            color: var(--color-text-inverse);
+            border: none;
+            padding: var(--spacing-md) var(--spacing-xl);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+            transition: var(--transition-normal);
+            margin-left: var(--spacing-md);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .loading {
+            text-align: center;
+            color: var(--color-text-secondary);
+            padding: var(--spacing-xl);
+            font-size: var(--font-size-sm);
+        }
+
+        .metric-item {
+            background: var(--color-background-overlay);
+            padding: var(--spacing-md) var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            min-width: 120px;
+            transition: var(--transition-normal);
+        }
+
+        .metric-item:hover {
+            background: var(--color-background-surface);
+        }
+
+        .metric-label {
+            display: block;
+            font-size: var(--font-size-xs);
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-xs);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .metric-value {
+            display: block;
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--color-text-primary);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: var(--spacing-5xl);
+            padding: var(--spacing-xl);
+            color: rgba(255,255,255,0.8);
+            font-size: var(--font-size-sm);
+        }
+
+        .footer a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin: 0 var(--spacing-xs);
+            transition: var(--transition-fast);
+        }
+
+        .footer a:hover {
+            color: var(--color-text-inverse);
+        }
+
+        .footer img {
+            width: 16px;
+            height: 16px;
+            margin-right: var(--spacing-xs);
+        }
+
+        .load-history-card {
+            grid-column: 1 / -1;
+        }
+
+        .load-chart-container {
+            width: 100%;
+            height: 150px;
+            background: var(--color-background-dark);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-md);
+        }
+
+        .live-indicator {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(39, 174, 96, 0.1);
+            color: var(--color-success);
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius-xl);
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-medium);
+            margin-left: var(--spacing-md);
+        }
+
+        .live-indicator::before {
+            content: '●';
+            margin-right: var(--spacing-xs);
+            animation: pulse 2s infinite;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius-xl);
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-semibold);
+            text-transform: none;
+            letter-spacing: 0.3px;
+        }
+
+        .status-success {
+            background: rgba(39, 174, 96, 0.15);
+            color: var(--color-success);
+        }
+
+        .status-warning {
+            background: rgba(243, 156, 18, 0.15);
+            color: var(--color-warning);
+        }
+
+        .status-error {
+            background: rgba(231, 76, 60, 0.15);
+            color: var(--color-error);
+        }
+
+        /* Scrollbar styling */
+        .table-container::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .table-container::-webkit-scrollbar-track {
+            background: var(--color-border-medium);
+            border-radius: var(--radius-sm);
+        }
+
+        .table-container::-webkit-scrollbar-thumb {
+            background: var(--color-primary);
+            border-radius: var(--radius-sm);
+            opacity: 0.6;
+        }
+
+        .table-container::-webkit-scrollbar-thumb:hover {
+            opacity: 0.8;
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .stat-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+            
+            .metrics-summary {
+                flex-direction: column;
+                gap: var(--spacing-md) !important;
+            }
+            
+            .metric-item {
+                min-width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CF Clearance Scraper 监控面板</h1>
+            <div class="header-controls">
+                <!-- Theme switcher will be inserted here by JavaScript -->
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <!-- 服务状态卡片 -->
+            <div class="card" data-span="1" data-order="1">
+                <h3><span class="icon">🛠️</span>服务状态</h3>
+                <div id="serviceStatus" class="loading">加载中...</div>
+            </div>
+
+            <!-- 浏览器实例卡片 -->
+            <div class="card" data-span="1" data-order="2">
+                <h3><span class="icon">🖥️</span>浏览器实例</h3>
+                <div id="instanceInfo" class="loading">加载中...</div>
+            </div>
+
+            <!-- 请求统计卡片 -->
+            <div class="card" data-span="1" data-order="3">
+                <h3><span class="icon">📊</span>请求统计</h3>
+                <div id="requestStats" class="loading">加载中...</div>
+            </div>
+
+            <!-- 系统资源卡片 -->
+            <div class="card" data-span="1" data-order="4">
+                <h3><span class="icon">⚙️</span>系统资源</h3>
+                <div id="systemResources" class="loading">加载中...</div>
+            </div>
+
+            <!-- 负载历史图表 -->
+            <div class="card load-history-card" data-span="full" data-order="5">
+                <h3>
+                    <span class="icon">📈</span>请求负载历史
+                    <span class="live-indicator">实时更新</span>
+                </h3>
+                <div class="metrics-summary flex flex-wrap gap-xl m-md">
+                    <div class="metric-item">
+                        <span class="metric-label">总请求数</span>
+                        <span class="metric-value" id="totalRequests">0</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">成功率</span>
+                        <span class="metric-value" id="successRate">0%</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">平均响应时间</span>
+                        <span class="metric-value" id="avgResponseTime">0s</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">运行时间</span>
+                        <span class="metric-value" id="uptime">0s</span>
+                    </div>
+                </div>
+                <div class="load-chart-container">
+                    <canvas id="loadHistoryChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- 请求历史表格 -->
+        <div class="table-container">
+            <h3>
+                <span class="icon">📋</span>最近请求记录
+                <button class="btn" onclick="restartService()">重启服务</button>
+                <span class="live-indicator">实时更新</span>
+            </h3>
+            <div id="requestTable" class="loading">加载中...</div>
+        </div>
+
+        <div class="footer">
+            <div class="flex justify-center items-center gap-3xl">
+                <span>
+                    Designed by <a href="https://x.com/0xsongsu" target="_blank">
+                        <img src="https://abs.twimg.com/favicons/twitter.2.ico" alt="Twitter"> 0xsongsu
+                    </a>
+                </span>
+                <span>
+                    Powered by <a href="https://claude.ai" target="_blank">
+                        <img src="https://claude.ai/favicon.ico" alt="Claude"> Claude
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Legacy JavaScript (temporary compatibility) -->
+    <script>
+        let updateInterval;
+        let ws = null;
+        const WS_URL = `${window.location.protocol === 'https:' ? 'wss:' : 'ws:'}//${window.location.host}/ws`;
+        
+        // Chart data
+        const chartData = {
+            labels: [],
+            values: []
+        };
+
+        // Format time
+        function formatTime(timestamp) {
+            return new Date(timestamp).toLocaleString('zh-CN');
+        }
+
+        // Format duration
+        function formatDuration(ms) {
+            if (ms < 1000) return `${ms}ms`;
+            if (ms < 60000) return `${(ms / 1000).toFixed(1)}s`;
+            if (ms < 3600000) return `${(ms / 60000).toFixed(1)}m`;
+            return `${(ms / 3600000).toFixed(1)}h`;
+        }
+
+        // WebSocket connection
+        function connectWebSocket() {
+            ws = new WebSocket(WS_URL);
+            
+            ws.onopen = () => {
+                console.log('WebSocket connected');
+            };
+            
+            ws.onmessage = (event) => {
+                try {
+                    const message = JSON.parse(event.data);
+                    if (message.type === 'request_completed') {
+                        fetchMonitorData();
+                    }
+                } catch (error) {
+                    console.error('Error parsing WebSocket message:', error);
+                }
+            };
+            
+            ws.onerror = (error) => {
+                console.error('WebSocket error:', error);
+            };
+            
+            ws.onclose = () => {
+                console.log('WebSocket disconnected, attempting reconnect...');
+                setTimeout(connectWebSocket, 5000);
+            };
+        }
+
+        // Fetch monitor data
+        async function fetchMonitorData() {
+            try {
+                const [monitorResponse, perfResponse, recentResponse, timeSeriesResponse] = await Promise.all([
+                    fetch('/api/monitor'),
+                    fetch('/api/performance'),
+                    fetch('/api/recent-requests'),
+                    fetch('/api/time-series')
+                ]);
+
+                const monitorData = await monitorResponse.json();
+                const perfData = await perfResponse.json();
+                const recentData = await recentResponse.json();
+                const timeSeriesData = await timeSeriesResponse.json();
+
+                updateDashboard(monitorData, perfData, recentData, timeSeriesData);
+            } catch (error) {
+                console.error('获取监控数据失败:', error);
+                showError('获取监控数据失败: ' + error.message);
+            }
+        }
+
+        // Show error
+        function showError(message) {
+            document.querySelectorAll('.loading').forEach(element => {
+                element.innerHTML = `<div style="color: var(--color-error);">${message}</div>`;
+            });
+        }
+
+        // Update dashboard
+        function updateDashboard(monitorData, perfData, recentData, timeSeriesData) {
+            updateServiceStatus(monitorData);
+            updateInstanceInfo(monitorData);
+            updateRequestStats(perfData);
+            updateSystemResources(monitorData);
+            updateRequestTable(recentData);
+            updateMetrics(perfData);
+            updateChart(timeSeriesData);
+        }
+
+        // Update service status
+        function updateServiceStatus(data) {
+            const element = document.getElementById('serviceStatus');
+            const status = data.status === 'operational' ? '运行中' : '离线';
+            const statusClass = data.status === 'operational' ? 'status-running' : 'status-error';
+            
+            element.innerHTML = `
+                <div class="flex justify-center">
+                    <div class="p-xl rounded-xl text-center" style="background: rgba(28, 168, 221, 0.1); border: 2px solid rgba(28, 168, 221, 0.2); min-width: 200px;">
+                        <div class="m-lg">
+                            <img src="https://dash.cloudflare.com/favicon.ico" alt="Cloudflare" style="width: 40px; height: 40px;">
+                        </div>
+                        <div class="font-bold text-lg" style="color: #1ca8dd; margin-bottom: 8px;">Cloudflare Bypass</div>
+                        <div class="text-success font-semibold text-sm">
+                            <span class="status-indicator ${statusClass}"></span>
+                            ${status}
+                        </div>
+                        <div class="text-muted text-xs" style="margin-top: 5px;">版本: ${data.service?.version || '2.0.0'}</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Update instance info
+        function updateInstanceInfo(data) {
+            const element = document.getElementById('instanceInfo');
+            const browser = data.browser || {};
+            const active = browser.active || 0;
+            const limit = browser.limit || 20;
+            const available = browser.available || (limit - active);
+            const usagePercent = limit > 0 ? (active / limit * 100).toFixed(1) : 0;
+            
+            element.innerHTML = `
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <div class="stat-value">${active}</div>
+                        <div class="stat-label">活跃实例</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${available}</div>
+                        <div class="stat-label">空闲实例</div>
+                    </div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: ${usagePercent}%"></div>
+                </div>
+                <div class="text-center text-sm text-secondary" style="margin-top: 5px;">
+                    使用率: ${usagePercent}% (${active}/${limit})
+                </div>
+            `;
+        }
+
+        // Update request stats
+        function updateRequestStats(data) {
+            const element = document.getElementById('requestStats');
+            const stats = data.data || {};
+            
+            let totalRequests = stats.total_requests || 0;
+            let totalSuccess = 0;
+            let totalFailed = 0;
+            
+            if (stats.request_types) {
+                Object.values(stats.request_types).forEach(type => {
+                    totalSuccess += type.success || 0;
+                    totalFailed += type.failed || 0;
+                });
+            }
+            
+            const successRate = totalRequests > 0 ? ((totalSuccess / totalRequests) * 100).toFixed(1) : 0;
+            
+            element.innerHTML = `
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <div class="stat-value">${totalRequests}</div>
+                        <div class="stat-label">总请求</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">${successRate}%</div>
+                        <div class="stat-label">成功率</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value text-success">${totalSuccess}</div>
+                        <div class="stat-label">成功</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value text-error">${totalFailed}</div>
+                        <div class="stat-label">失败</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Update system resources
+        function updateSystemResources(data) {
+            const element = document.getElementById('systemResources');
+            const system = data.system || {};
+            const cpu = system.cpu?.usage || '0%';
+            const memory = system.memory?.used || '0%';
+            const memAvailable = system.memory?.available || 'N/A';
+            
+            element.innerHTML = `
+                <div class="flex flex-col gap-lg">
+                    <div>
+                        <div class="flex justify-between m-xs">
+                            <span class="text-secondary text-sm">CPU 使用率</span>
+                            <span class="font-bold text-primary">${cpu}</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: ${cpu}; background: linear-gradient(90deg, var(--color-info), var(--color-info-dark));"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between m-xs">
+                            <span class="text-secondary text-sm">内存使用率</span>
+                            <span class="font-bold text-primary">${memory}</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: ${memory}; background: linear-gradient(90deg, var(--color-error), var(--color-error-dark));"></div>
+                        </div>
+                    </div>
+                    <div class="text-center text-xs text-secondary" style="margin-top: 10px;">
+                        可用内存: ${memAvailable}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Update request table
+        function updateRequestTable(data) {
+            const element = document.getElementById('requestTable');
+            const requests = data.data || [];
+            
+            if (requests.length === 0) {
+                element.innerHTML = '<p class="text-center text-secondary p-xl">暂无请求记录</p>';
+                return;
+            }
+            
+            const tableHTML = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>时间</th>
+                            <th>类型</th>
+                            <th>URL</th>
+                            <th>耗时</th>
+                            <th>状态</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${requests.map(req => {
+                            const statusClass = req.success ? 'status-success' : 'status-error';
+                            const statusText = req.success ? '成功' : '失败';
+                            const typeLabel = req.type === 'cftoken' ? 'Token' : '5s Bypass';
+                            const typeColor = req.type === 'cftoken' ? '#1ca8dd' : '#e67e22';
+                            
+                            return `
+                                <tr>
+                                    <td class="text-xs">${formatTime(req.time)}</td>
+                                    <td><span class="font-bold" style="color: ${typeColor};">${typeLabel}</span></td>
+                                    <td style="max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${req.url || 'N/A'}">
+                                        ${req.url || 'N/A'}
+                                    </td>
+                                    <td>${req.duration}</td>
+                                    <td><span class="status-badge ${statusClass}">${statusText}</span></td>
+                                </tr>
+                            `;
+                        }).join('')}
+                    </tbody>
+                </table>
+            `;
+            
+            element.innerHTML = tableHTML;
+        }
+
+        // Update metrics
+        function updateMetrics(data) {
+            const stats = data.data || {};
+            document.getElementById('totalRequests').textContent = stats.total_requests || 0;
+            
+            let successRate = 0;
+            if (stats.request_types) {
+                let totalSuccess = 0, total = 0;
+                Object.values(stats.request_types).forEach(type => {
+                    totalSuccess += type.success || 0;
+                    total += type.total || 0;
+                });
+                successRate = total > 0 ? ((totalSuccess / total) * 100).toFixed(1) : 0;
+            }
+            document.getElementById('successRate').textContent = `${successRate}%`;
+            
+            const avgTime = stats.recent_performance?.last_hour_avg_time || '0s';
+            document.getElementById('avgResponseTime').textContent = avgTime;
+            
+            document.getElementById('uptime').textContent = stats.uptime || '0s';
+        }
+
+        // Update chart
+        function updateChart(data) {
+            const canvas = document.getElementById('loadHistoryChart');
+            if (!canvas) return;
+            
+            const ctx = canvas.getContext('2d');
+            const timeSeriesData = data.data?.data || [];
+            
+            const rect = canvas.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+            
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            if (timeSeriesData.length < 2) return;
+            
+            const values = timeSeriesData.map(d => d.count);
+            const maxValue = Math.max(...values, 1);
+            
+            ctx.strokeStyle = '#00ff88';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            
+            const padding = 20;
+            const width = canvas.width - padding * 2;
+            const height = canvas.height - padding * 2;
+            
+            values.forEach((value, index) => {
+                const x = padding + (width * index / (values.length - 1));
+                const y = padding + height - (height * value / maxValue);
+                
+                if (index === 0) {
+                    ctx.moveTo(x, y);
+                } else {
+                    ctx.lineTo(x, y);
+                }
+            });
+            
+            ctx.stroke();
+            
+            ctx.fillStyle = 'rgba(0, 255, 136, 0.1)';
+            ctx.lineTo(canvas.width - padding, canvas.height - padding);
+            ctx.lineTo(padding, canvas.height - padding);
+            ctx.closePath();
+            ctx.fill();
+        }
+
+        // Restart service
+        async function restartService() {
+            if (!confirm('确定要重启服务吗？')) return;
+            
+            try {
+                const response = await fetch('/api/service/restart', { method: 'POST' });
+                if (response.ok) {
+                    alert('服务重启成功！');
+                    setTimeout(fetchMonitorData, 3000);
+                } else {
+                    throw new Error('重启失败');
+                }
+            } catch (error) {
+                alert('重启失败: ' + error.message);
+            }
+        }
+
+        // Start monitoring
+        function startMonitoring() {
+            fetchMonitorData();
+            updateInterval = setInterval(fetchMonitorData, 2000);
+            connectWebSocket();
+        }
+
+        // Stop monitoring
+        function stopMonitoring() {
+            if (updateInterval) {
+                clearInterval(updateInterval);
+            }
+            if (ws) {
+                ws.close();
+            }
+        }
+
+        // Initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', startMonitoring);
+        
+        // Handle page visibility
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopMonitoring();
+            } else {
+                startMonitoring();
+            }
+        });
+        
+        window.addEventListener('beforeunload', stopMonitoring);
+    </script>
+
+    <!-- Modern JavaScript Modules -->
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

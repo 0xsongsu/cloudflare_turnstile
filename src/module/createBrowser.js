@@ -10,8 +10,17 @@ async function createBrowser() {
         const { browser } = await connect({
             headless: false,
             turnstile: true,
-            connectOption: { defaultViewport: null },
+            connectOption: { 
+                defaultViewport: {
+                    width: 1280,
+                    height: 800
+                }
+            },
             disableXvfb: false,
+            args: [
+                '--window-size=1280,800',
+                '--window-position=0,0'
+            ]
         })
 
         // console.log('Browser launched');

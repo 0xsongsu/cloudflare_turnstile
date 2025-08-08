@@ -1,0 +1,602 @@
+[0;32m🚀 Starting CF Clearance Hybrid System[0m
+[1;33m📦 Installing Node.js dependencies...[0m
+
+up to date, audited 467 packages in 782ms
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[1;33m📦 Installing Go dependencies...[0m
+[0;32m🎯 Starting orchestrator...[0m
+2025/08/08 19:25:13 🚀 Starting CF Clearance Orchestrator...
+2025/08/08 19:25:13 Starting worker manager with 8 initial workers
+2025/08/08 19:25:13 Worker worker-1 started (PID: 82318)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-1
+2025/08/08 19:25:13 Worker worker-2 started (PID: 82319)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-2
+2025/08/08 19:25:13 Worker worker-3 started (PID: 82320)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-3
+2025/08/08 19:25:13 Worker worker-4 started (PID: 82321)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-4
+2025/08/08 19:25:13 Worker worker-5 started (PID: 82322)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-5
+2025/08/08 19:25:13 Worker worker-6 started (PID: 82323)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-6
+2025/08/08 19:25:13 Worker worker-7 started (PID: 82324)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-7
+2025/08/08 19:25:13 Worker worker-8 started (PID: 82325)
+2025/08/08 19:25:13 ✅ Spawned worker: worker-8
+2025/08/08 19:25:13 ✅ Orchestrator started on port 3000
+2025/08/08 19:25:13 📊 Workers: min=8, max=16
+2025/08/08 19:25:13 🌐 Browsers per worker: 3
+2025/08/08 19:25:13 💾 Max concurrent requests: 48
+2025/08/08 19:25:14 [worker-2] info: Worker worker-2 started with browser limit: 3
+2025/08/08 19:25:14 [worker-4] info: Worker worker-4 started with browser limit: 3
+2025/08/08 19:25:14 [worker-8] info: Worker worker-8 started with browser limit: 3
+2025/08/08 19:25:14 [worker-6] info: Worker worker-6 started with browser limit: 3
+2025/08/08 19:25:14 [worker-7] info: Worker worker-7 started with browser limit: 3
+2025/08/08 19:25:14 [worker-2] info: Worker worker-2 initializing...
+2025/08/08 19:25:14 [worker-2] info: Initializing browser for worker-2...
+2025/08/08 19:25:14 [worker-1] info: Worker worker-1 started with browser limit: 3
+2025/08/08 19:25:14 [worker-4] info: Worker worker-4 initializing...
+2025/08/08 19:25:14 [worker-4] info: Initializing browser for worker-4...
+2025/08/08 19:25:14 [worker-6] info: Worker worker-6 initializing...
+2025/08/08 19:25:14 [worker-6] info: Initializing browser for worker-6...
+2025/08/08 19:25:14 [worker-7] info: Worker worker-7 initializing...
+2025/08/08 19:25:14 [worker-7] info: Initializing browser for worker-7...
+2025/08/08 19:25:14 [worker-8] info: Worker worker-8 initializing...
+2025/08/08 19:25:14 [worker-8] info: Initializing browser for worker-8...
+2025/08/08 19:25:14 [worker-1] info: Worker worker-1 initializing...
+2025/08/08 19:25:14 [worker-1] info: Initializing browser for worker-1...
+2025/08/08 19:25:14 [worker-5] info: Worker worker-5 started with browser limit: 3
+2025/08/08 19:25:14 [worker-3] info: Worker worker-3 started with browser limit: 3
+2025/08/08 19:25:14 [worker-3] info: Worker worker-3 initializing...
+2025/08/08 19:25:14 [worker-3] info: Initializing browser for worker-3...
+2025/08/08 19:25:14 [worker-5] info: Worker worker-5 initializing...
+2025/08/08 19:25:14 [worker-5] info: Initializing browser for worker-5...
+2025/08/08 19:25:17 [worker-4] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-2] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-6] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-3] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-8] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-5] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-7] info: Browser initialized successfully
+2025/08/08 19:25:17 [worker-1] info: Browser initialized successfully
+[GIN] 2025/08/08 - 19:25:43 | 200 |      564.25µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:25:43 | 200 |      501.25µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:25:43 | 200 |     353.708µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:25:43 | 200 |      36.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:25:46 | 200 |       12.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:25:46 | 200 |     157.042µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:25:46 | 200 |       9.833µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:25:46 | 200 |      66.334µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:43 | 200 |        1.36ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:26:43 | 200 |     227.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:43 | 200 |       1.665ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:26:43 | 200 |     234.542µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:26:45 | 200 |     122.041µs |             ::1 | GET      "/api/monitor"
+2025/08/08 19:26:47 [worker-4] info: Processing task task_1754652407730859000
+2025/08/08 19:26:47 [worker-5] info: Processing task task_1754652407730861000
+2025/08/08 19:26:47 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-3] info: Processing task task_1754652407730877000
+2025/08/08 19:26:47 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-2] info: Processing task task_1754652407730869000
+2025/08/08 19:26:47 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-8] info: Processing task task_1754652407730859000
+2025/08/08 19:26:47 [worker-8] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-8] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-8] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-6] info: Processing task task_1754652407730840000
+2025/08/08 19:26:47 [worker-1] info: Processing task task_1754652407730861000
+2025/08/08 19:26:47 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 19:26:47 [worker-7] info: Processing task task_1754652407730878000
+2025/08/08 19:26:47 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:26:47 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:26:47 [worker-7] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 19:26:57 | 200 |      33.708µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:26:57 | 200 |  215.875667ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:26:57 | 200 |  287.509042ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:26:57 | 200 |  221.561667ms |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:57 | 200 |   78.518208ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:26:57 | 200 |      30.709µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:26:57 | 200 |      60.167µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:26:58 | 200 |   59.881167ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:26:58 | 200 |      25.709µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:58 | 200 |      18.041µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:26:58 | 200 |      22.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:58 | 200 |      15.084µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:26:58 | 200 |        17.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:26:58 | 200 |         2.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:26:58 | 200 |      68.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:26:58 | 200 |    1.741041ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:00 | 200 |   93.834791ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:00 | 200 |   21.663917ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:00 | 200 |   91.666125ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:00 | 200 |    51.08575ms |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:00 | 200 |  3.412655209s |             ::1 | GET      "/ws"
+[GIN] 2025/08/08 - 19:27:00 | 304 |     756.416µs |             ::1 | GET      "/monitor/"
+[GIN] 2025/08/08 - 19:27:00 | 200 |         1m40s |             ::1 | GET      "/ws"
+[GIN] 2025/08/08 - 19:27:00 | 200 |         1m40s |             ::1 | GET      "/ws"
+[GIN] 2025/08/08 - 19:27:03 | 200 |     170.708µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:03 | 200 |      36.667µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:03 | 200 |    50.51975ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:03 | 200 |   50.851167ms |             ::1 | GET      "/api/performance"
+2025/08/08 19:27:03 [worker-1] info: Task completed, result type: string
+2025/08/08 19:27:04 [worker-1] info: Task task_1754652407730861000 completed in 16216ms
+[GIN] 2025/08/08 - 19:27:04 | 200 | 16.328457041s |             ::1 | POST     "/"
+2025/08/08 19:27:04 [worker-1] info: Processing task task_1754652407730861000
+2025/08/08 19:27:04 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:27:04 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:27:04 [worker-1] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 19:27:05 | 200 |    4.693458ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:05 | 200 |  348.072583ms |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:05 | 200 |  340.035625ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:05 | 200 |     397.785ms |             ::1 | GET      "/api/monitor"
+2025/08/08 19:27:06 [worker-6] info: Task completed, result type: string
+2025/08/08 19:27:06 [worker-6] info: Task task_1754652407730840000 completed in 18391ms
+2025/08/08 19:27:06 [worker-6] info: Processing task task_1754652407730870000
+2025/08/08 19:27:06 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 19:27:06 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 19:27:06 [worker-6] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 19:27:06 | 500 | 18.400139458s |       127.0.0.1 | POST     "/"
+2025/08/08 19:27:06 [worker-5] info: Task completed, result type: string
+2025/08/08 19:27:06 [worker-3] info: Task completed, result type: string
+2025/08/08 19:27:06 [worker-5] info: Task task_1754652407730861000 completed in 18410ms
+[GIN] 2025/08/08 - 19:27:06 | 500 | 18.422608583s |       127.0.0.1 | POST     "/"
+[GIN] 2025/08/08 - 19:27:06 | 500 | 18.423362791s |             ::1 | POST     "/"
+2025/08/08 19:27:06 [worker-3] info: Task task_1754652407730877000 completed in 18416ms
+[GIN] 2025/08/08 - 19:27:06 | 200 |      64.958µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:06 | 200 |    1.028667ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:06 | 200 |         5.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:06 | 200 |      24.666µs |             ::1 | GET      "/api/time-series"
+2025/08/08 19:27:07 [worker-4] info: Task completed, result type: string
+[GIN] 2025/08/08 - 19:27:07 | 500 | 19.490946209s |             ::1 | POST     "/"
+2025/08/08 19:27:07 [worker-4] info: Task task_1754652407730859000 completed in 19446ms
+2025/08/08 19:27:07 [worker-2] info: Task completed, result type: string
+2025/08/08 19:27:07 [worker-2] info: Task task_1754652407730869000 completed in 19565ms
+[GIN] 2025/08/08 - 19:27:07 | 500 |   19.5893725s |       127.0.0.1 | POST     "/"
+2025/08/08 19:27:07 [worker-7] info: Task completed, result type: string
+2025/08/08 19:27:07 [worker-7] info: Task task_1754652407730878000 completed in 19610ms
+[GIN] 2025/08/08 - 19:27:07 | 500 |    19.614892s |             ::1 | POST     "/"
+2025/08/08 19:27:07 [worker-8] info: Task completed, result type: string
+[GIN] 2025/08/08 - 19:27:07 | 500 | 20.189744125s |             ::1 | POST     "/"
+2025/08/08 19:27:07 [worker-8] info: Task task_1754652407730859000 completed in 20187ms
+[GIN] 2025/08/08 - 19:27:08 | 200 |    2.292542ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:08 | 200 |    2.586375ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:08 | 200 |      31.333µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:08 | 200 |       9.292µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:10 | 200 |      34.792µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:10 | 200 |      10.084µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:10 | 200 |      11.291µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:10 | 200 |     218.833µs |             ::1 | GET      "/api/monitor"
+2025/08/08 19:27:11 [worker-6] info: Task completed, result type: string
+2025/08/08 19:27:11 [worker-6] info: Task task_1754652407730870000 completed in 4977ms
+[GIN] 2025/08/08 - 19:27:11 | 200 | 23.376593959s |       127.0.0.1 | POST     "/"
+2025/08/08 19:27:11 [worker-1] info: Task completed, result type: string
+2025/08/08 19:27:11 [worker-1] info: Task task_1754652407730861000 completed in 7359ms
+[GIN] 2025/08/08 - 19:27:11 | 500 | 23.687385542s |       127.0.0.1 | POST     "/"
+[GIN] 2025/08/08 - 19:27:12 | 200 |      18.042µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:12 | 200 |      30.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:12 | 200 |     141.584µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:12 | 200 |     191.834µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:14 | 200 |       8.166µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:14 | 200 |      373.75µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:14 | 200 |      13.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:14 | 200 |      34.541µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:16 | 200 |     253.333µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:16 | 200 |      15.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:16 | 200 |      18.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:16 | 200 |       12.75µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:18 | 200 |      22.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:18 | 200 |     191.916µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:18 | 200 |      38.541µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:18 | 200 |          46µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:20 | 200 |      18.916µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:20 | 200 |      18.459µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:20 | 200 |       27.25µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:20 | 200 |     176.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:22 | 200 |      62.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:22 | 200 |     103.208µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:22 | 200 |       61.75µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:22 | 200 |     212.416µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:24 | 200 |       8.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:24 | 200 |      232.25µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:24 | 200 |      11.375µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:24 | 200 |      38.875µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:26 | 200 |      10.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:26 | 200 |     138.417µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:26 | 200 |      19.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:26 | 200 |      13.709µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:28 | 200 |     178.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:28 | 200 |      42.125µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:28 | 200 |        16.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:28 | 200 |      13.125µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:30 | 200 |      23.584µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:30 | 200 |       9.709µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:30 | 200 |       9.959µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:30 | 200 |     240.416µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:32 | 200 |     107.791µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:32 | 200 |     144.166µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:32 | 200 |      84.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:32 | 200 |      12.459µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:34 | 200 |      21.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:34 | 200 |     350.875µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:34 | 200 |       4.916µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:34 | 200 |     228.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:36 | 200 |      343.25µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:36 | 200 |       21.25µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:36 | 200 |       22.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:36 | 200 |       6.708µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:38 | 200 |      11.958µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:38 | 200 |       7.667µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:38 | 200 |     131.458µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:38 | 200 |      10.917µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:40 | 200 |       13.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:40 | 200 |      18.959µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:40 | 200 |       9.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:40 | 200 |     102.958µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:42 | 200 |     105.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:42 | 200 |       6.084µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:42 | 200 |       6.917µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:42 | 200 |      10.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:44 | 200 |      47.375µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:44 | 200 |     304.042µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:44 | 200 |      93.417µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:44 | 200 |      41.709µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:46 | 200 |       9.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:46 | 200 |       257.5µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:46 | 200 |      15.167µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:46 | 200 |      64.084µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:48 | 200 |       9.792µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:48 | 200 |      13.458µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:48 | 200 |       8.959µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:48 | 200 |     186.166µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:50 | 200 |     146.083µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:50 | 200 |      12.583µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:50 | 200 |        35.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:50 | 200 |      67.917µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:52 | 200 |       6.667µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:52 | 200 |       6.791µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:52 | 200 |        7.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:52 | 200 |     102.833µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:54 | 200 |      37.417µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:54 | 200 |        18.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:54 | 200 |        8.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:54 | 200 |     531.625µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:56 | 200 |       7.792µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:56 | 200 |       11.75µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:27:56 | 200 |       8.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:56 | 200 |     112.166µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:58 | 200 |       7.125µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:27:58 | 200 |      98.292µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:27:58 | 200 |       6.667µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:27:58 | 200 |      42.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:00 | 200 |     138.459µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:00 | 200 |       33.25µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:00 | 200 |      26.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:00 | 200 |    1.041333ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:02 | 200 |      12.375µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:02 | 200 |      15.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:02 | 200 |      13.459µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:02 | 200 |     115.333µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:04 | 200 |      32.959µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:04 | 200 |     135.959µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:04 | 200 |      16.166µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:04 | 200 |      12.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:06 | 200 |     189.583µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:06 | 200 |     128.083µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:06 | 200 |      68.959µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:06 | 200 |      34.209µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:08 | 200 |      33.458µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:08 | 200 |     112.292µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:08 | 200 |       7.375µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:08 | 200 |       5.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:10 | 200 |       8.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:10 | 200 |      97.834µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:10 | 200 |       8.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:10 | 200 |      26.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:12 | 200 |       5.167µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:12 | 200 |     148.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:12 | 200 |      12.666µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:12 | 200 |      11.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:14 | 200 |     230.292µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:14 | 200 |         4.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:14 | 200 |      53.208µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:14 | 200 |        10.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:16 | 200 |       5.708µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:16 | 200 |      27.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:16 | 200 |     147.667µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:16 | 200 |      23.167µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:18 | 200 |      17.583µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:18 | 200 |     164.458µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:18 | 200 |        9.25µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:18 | 200 |      72.666µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:20 | 200 |      12.708µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:20 | 200 |       2.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:20 | 200 |       9.292µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:20 | 200 |     169.166µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:22 | 200 |       8.291µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:22 | 200 |        12.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:22 | 200 |       163.5µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:22 | 200 |      15.042µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:24 | 200 |      24.125µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:24 | 200 |      24.292µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:24 | 200 |      17.541µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:24 | 200 |     172.959µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:26 | 200 |      71.917µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:26 | 200 |     130.333µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:26 | 200 |      29.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:26 | 200 |      28.917µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:28 | 200 |      99.417µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:28 | 200 |      10.334µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:28 | 200 |       5.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:28 | 200 |        36.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:30 | 200 |     232.458µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:30 | 200 |      13.833µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:30 | 200 |          12µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:30 | 200 |        57.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:32 | 200 |     140.958µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:32 | 200 |      14.125µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:32 | 200 |      33.083µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:32 | 200 |      13.125µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:34 | 200 |       5.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:34 | 200 |     109.541µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:34 | 200 |       9.792µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:34 | 200 |      16.083µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:36 | 200 |       8.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:36 | 200 |      10.458µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:36 | 200 |      35.209µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:36 | 200 |     186.958µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:38 | 200 |      98.291µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:38 | 200 |           7µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:38 | 200 |       2.125µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:38 | 200 |       1.875µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:40 | 200 |     145.833µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:40 | 200 |      17.125µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:40 | 200 |       3.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:40 | 200 |      11.917µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:42 | 200 |      65.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:42 | 200 |      10.333µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:42 | 200 |       24.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:42 | 200 |      52.667µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:44 | 200 |       8.417µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:44 | 200 |        6.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:44 | 200 |      21.375µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:44 | 200 |     126.542µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:46 | 200 |       6.708µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:46 | 200 |      16.959µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:46 | 200 |     135.084µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:46 | 200 |      28.791µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:48 | 200 |       8.917µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:48 | 200 |        17.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:48 | 200 |      10.083µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:48 | 200 |     133.458µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:50 | 200 |        8.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:50 | 200 |     150.708µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:50 | 200 |       7.708µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:50 | 200 |       7.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:52 | 200 |       5.833µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:52 | 200 |       9.375µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:52 | 200 |     148.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:52 | 200 |      28.333µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:54 | 200 |      11.292µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:54 | 200 |     121.625µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:54 | 200 |      28.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:54 | 200 |      23.667µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:56 | 200 |       8.292µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:56 | 200 |         7.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:56 | 200 |      11.375µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:28:56 | 200 |     144.875µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:58 | 200 |      38.042µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:28:58 | 200 |       8.166µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:28:58 | 200 |     593.875µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:28:58 | 200 |      15.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:00 | 200 |      12.292µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:00 | 200 |     118.958µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:00 | 200 |      25.667µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:00 | 200 |      11.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:02 | 200 |       7.542µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:02 | 200 |       4.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:02 | 200 |     162.834µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:02 | 200 |     579.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:04 | 200 |     291.791µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:04 | 200 |      17.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:04 | 200 |      23.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:04 | 200 |       10.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:06 | 200 |      13.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:06 | 200 |       8.333µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:06 | 200 |     127.459µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:06 | 200 |         6.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:08 | 200 |       7.959µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:08 | 200 |     142.708µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:08 | 200 |      43.584µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:08 | 200 |       5.167µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:10 | 200 |     351.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:10 | 200 |      245.25µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:10 | 200 |     381.959µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:10 | 200 |         517µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:12 | 200 |       8.375µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:12 | 200 |       7.708µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:12 | 200 |        10.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:12 | 200 |     150.708µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:14 | 200 |      17.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:14 | 200 |       7.166µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:14 | 200 |      16.417µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:14 | 200 |     181.625µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:16 | 200 |       8.334µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:16 | 200 |       9.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:16 | 200 |     139.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:16 | 200 |       6.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:18 | 200 |      20.167µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:18 | 200 |     173.375µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:18 | 200 |      20.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:18 | 200 |      10.125µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:20 | 200 |     111.875µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:20 | 200 |      17.916µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:20 | 200 |       6.917µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:20 | 200 |       6.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:22 | 200 |       8.375µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:22 | 200 |     106.792µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:22 | 200 |        13.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:22 | 200 |       6.834µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:24 | 200 |     105.041µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:24 | 200 |      15.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:24 | 200 |       4.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:24 | 200 |       8.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:26 | 200 |      12.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:26 | 200 |        7.25µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:26 | 200 |       7.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:26 | 200 |     152.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:28 | 200 |       8.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:28 | 200 |       5.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:28 | 200 |      10.959µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:28 | 200 |     134.542µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:30 | 200 |      11.875µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:30 | 200 |     144.125µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:30 | 200 |        5.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:30 | 200 |         9.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:32 | 200 |      17.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:32 | 200 |      12.417µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:32 | 200 |     130.791µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:32 | 200 |      10.166µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:34 | 200 |       6.833µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:34 | 200 |     156.709µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:34 | 200 |      11.542µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:34 | 200 |      22.333µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:36 | 200 |      23.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:36 | 200 |      12.834µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:36 | 200 |     173.583µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:36 | 200 |       5.167µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:38 | 200 |       13.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:38 | 200 |       674.5µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:38 | 200 |      17.208µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:38 | 200 |      25.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:40 | 200 |      12.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:40 | 200 |       5.292µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:40 | 200 |      10.958µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:40 | 200 |      293.25µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:42 | 200 |       7.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:42 | 200 |       8.209µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:42 | 200 |     163.542µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:42 | 200 |        9.75µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:44 | 200 |      17.167µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:44 | 200 |      23.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:44 | 200 |     178.084µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:44 | 200 |      12.459µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:46 | 200 |       6.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:46 | 200 |      11.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:46 | 200 |      23.292µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:46 | 200 |     266.833µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:48 | 200 |     249.792µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:48 | 200 |        37.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:48 | 200 |      10.333µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:48 | 200 |           8µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:50 | 200 |        14.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:50 | 200 |     129.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:50 | 200 |      20.791µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:50 | 200 |       6.042µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:52 | 200 |      14.834µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:52 | 200 |       5.583µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:52 | 200 |     165.875µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:52 | 200 |       5.792µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:54 | 200 |      14.875µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:54 | 200 |      18.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:54 | 200 |       7.834µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:54 | 200 |     755.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:56 | 200 |     487.708µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:56 | 200 |       10.25µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:56 | 200 |      47.333µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:56 | 200 |      18.541µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:29:58 | 200 |      10.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:29:58 | 200 |       5.083µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:29:58 | 200 |     131.292µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:29:58 | 200 |      11.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:00 | 200 |       4.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:00 | 200 |          14µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:00 | 200 |     168.708µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:00 | 200 |      15.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:02 | 200 |          20µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:02 | 200 |        4.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:02 | 200 |      24.041µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:02 | 200 |     563.291µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:04 | 200 |       15.25µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:04 | 200 |          15µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:04 | 200 |       18.75µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:04 | 200 |      135.75µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:06 | 200 |       283.5µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:06 | 200 |       8.917µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:06 | 200 |      21.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:06 | 200 |      40.042µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:08 | 200 |      32.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:08 | 200 |    1.606583ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:08 | 200 |      68.833µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:08 | 200 |       12.75µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:10 | 200 |     233.375µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:10 | 200 |      14.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:10 | 200 |       23.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:10 | 200 |      19.791µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:12 | 200 |      99.541µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:12 | 200 |       21.25µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:12 | 200 |     570.292µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:12 | 200 |      92.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:14 | 200 |     666.667µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:14 | 200 |     114.959µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:14 | 200 |      66.917µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:14 | 200 |     125.917µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:16 | 200 |          26µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:16 | 200 |      18.542µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:16 | 200 |     178.542µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:16 | 200 |      18.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:18 | 200 |         199µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:18 | 200 |      26.125µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:18 | 200 |      37.083µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:18 | 200 |       37.25µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:20 | 200 |       9.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:20 | 200 |      63.333µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:20 | 200 |     378.167µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:20 | 200 |      26.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:22 | 200 |         180µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:22 | 200 |     149.542µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:22 | 200 |    1.073667ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:22 | 200 |     107.667µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:24 | 200 |      54.375µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:24 | 200 |      39.416µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:24 | 200 |     296.958µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:24 | 200 |      37.417µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:26 | 200 |      109.75µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:26 | 200 |       7.541µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:26 | 200 |       4.584µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:26 | 200 |      27.291µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:28 | 200 |         118µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:28 | 200 |        31.5µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:28 | 200 |    1.302458ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:28 | 200 |      103.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:30 | 200 |      85.833µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:30 | 200 |      89.125µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:30 | 200 |    1.413292ms |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:30 | 200 |     187.958µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:32 | 200 |      50.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:32 | 200 |          58µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:32 | 200 |      76.458µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:32 | 200 |     507.334µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:34 | 200 |      25.166µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 19:30:34 | 200 |      12.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 19:30:34 | 200 |      39.792µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 19:30:34 | 200 |     349.583µs |             ::1 | GET      "/api/monitor"
+[GIN] 2025/08/08 - 19:30:36 | 200 |         3m33s |             ::1 | GET      "/ws"
+signal: killed

@@ -1,0 +1,891 @@
+[0;32m🚀 Starting CF Clearance Hybrid System[0m
+[1;33m📦 Installing Node.js dependencies...[0m
+
+up to date, audited 467 packages in 2s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[1;33m📦 Installing Go dependencies...[0m
+[0;32m🎯 Starting orchestrator...[0m
+2025/08/08 22:01:01 🚀 Starting CF Clearance Orchestrator...
+2025/08/08 22:01:01 Starting worker manager with 5 initial workers
+2025/08/08 22:01:01 Worker worker-1 started (PID: 98946)
+2025/08/08 22:01:01 ✅ Spawned worker: worker-1
+2025/08/08 22:01:01 Worker worker-2 started (PID: 98947)
+2025/08/08 22:01:01 ✅ Spawned worker: worker-2
+2025/08/08 22:01:01 Worker worker-3 started (PID: 98948)
+2025/08/08 22:01:01 ✅ Spawned worker: worker-3
+2025/08/08 22:01:01 Worker worker-4 started (PID: 98949)
+2025/08/08 22:01:01 ✅ Spawned worker: worker-4
+2025/08/08 22:01:01 Worker worker-5 started (PID: 98950)
+2025/08/08 22:01:01 ✅ Spawned worker: worker-5
+2025/08/08 22:01:01 ✅ Orchestrator started on port 3000
+2025/08/08 22:01:01 📊 Workers: min=5, max=10
+2025/08/08 22:01:01 🌐 Browsers per worker: 4
+2025/08/08 22:01:01 💾 Max concurrent requests: 40
+2025/08/08 22:01:01 [worker-4] info: Worker worker-4 started with browser limit: 4
+2025/08/08 22:01:01 [worker-1] info: Worker worker-1 started with browser limit: 4
+2025/08/08 22:01:01 [worker-3] info: Worker worker-3 started with browser limit: 4
+2025/08/08 22:01:01 [worker-2] info: Worker worker-2 started with browser limit: 4
+2025/08/08 22:01:01 [worker-5] info: Worker worker-5 started with browser limit: 4
+2025/08/08 22:01:01 [worker-4] info: Worker worker-4 initializing...
+2025/08/08 22:01:01 [worker-4] info: Initializing browser for worker-4...
+2025/08/08 22:01:01 [worker-3] info: Worker worker-3 initializing...
+2025/08/08 22:01:01 [worker-1] info: Worker worker-1 initializing...
+2025/08/08 22:01:01 [worker-3] info: Initializing browser for worker-3...
+2025/08/08 22:01:01 [worker-1] info: Initializing browser for worker-1...
+2025/08/08 22:01:01 [worker-2] info: Worker worker-2 initializing...
+2025/08/08 22:01:01 [worker-2] info: Initializing browser for worker-2...
+2025/08/08 22:01:01 [worker-5] info: Worker worker-5 initializing...
+2025/08/08 22:01:01 [worker-5] info: Initializing browser for worker-5...
+2025/08/08 22:01:03 [worker-5] info: Browser initialized successfully
+2025/08/08 22:01:03 [worker-1] info: Browser initialized successfully
+2025/08/08 22:01:03 [worker-4] info: Browser initialized successfully
+2025/08/08 22:01:03 [worker-3] info: Browser initialized successfully
+2025/08/08 22:01:03 [worker-2] info: Browser initialized successfully
+2025/08/08 22:01:04 ✅ Worker worker-3 added to pool
+2025/08/08 22:01:04 ✅ Worker worker-1 added to pool
+2025/08/08 22:01:04 ✅ Worker worker-4 added to pool
+2025/08/08 22:01:04 ✅ Worker worker-5 added to pool
+2025/08/08 22:01:04 ✅ Worker worker-2 added to pool
+[GIN] 2025/08/08 - 22:01:14 | 200 |      55.791µs |             ::1 | GET      "/health"
+[GIN] 2025/08/08 - 22:01:29 | 200 |     282.959µs |             ::1 | GET      "/api/monitor"
+2025/08/08 22:01:31 [worker-3] info: Processing task task_1754661691332706000_1
+2025/08/08 22:01:31 [worker-5] info: Processing task task_1754661691332710000_3
+2025/08/08 22:01:31 [worker-4] info: Processing task task_1754661691332715000_5
+2025/08/08 22:01:31 [worker-1] info: Processing task task_1754661691332706000_2
+2025/08/08 22:01:31 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:31 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:31 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:31 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:31 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:01:31 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:31 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:31 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:01:31 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:01:31 [worker-2] info: Processing task task_1754661691332713000_4
+2025/08/08 22:01:31 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:31 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:31 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:01:31 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:31 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:31 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:01:40 [worker-2] info: Task completed, result type: string
+2025/08/08 22:01:40 [worker-2] info: Task task_1754661691332713000_4 completed in 9051ms
+[GIN] 2025/08/08 - 22:01:40 | 200 |  9.054430125s |       127.0.0.1 | POST     "/"
+2025/08/08 22:01:40 [worker-2] info: Processing task task_1754661691332791000_6
+2025/08/08 22:01:40 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:40 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:40 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:01:40 [worker-1] info: Task completed, result type: string
+2025/08/08 22:01:40 [worker-1] info: Task task_1754661691332706000_2 completed in 9517ms
+[GIN] 2025/08/08 - 22:01:40 | 200 |    9.5188915s |             ::1 | POST     "/"
+2025/08/08 22:01:40 [worker-1] info: Processing task task_1754661691332810000_7
+2025/08/08 22:01:40 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:40 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:40 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:01:41 [worker-5] info: Task completed, result type: string
+2025/08/08 22:01:41 [worker-5] info: Task task_1754661691332710000_3 completed in 9756ms
+[GIN] 2025/08/08 - 22:01:41 | 200 |  9.758853458s |       127.0.0.1 | POST     "/"
+2025/08/08 22:01:41 [worker-5] info: Processing task task_1754661691332840000_8
+2025/08/08 22:01:41 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:41 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:41 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:01:41 [worker-4] info: Task completed, result type: string
+2025/08/08 22:01:41 [worker-4] info: Task task_1754661691332715000_5 completed in 10170ms
+[GIN] 2025/08/08 - 22:01:41 | 200 | 10.172004792s |       127.0.0.1 | POST     "/"
+2025/08/08 22:01:41 [worker-4] info: Processing task task_1754661691332908000_9
+2025/08/08 22:01:41 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:41 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:41 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:01:47 [worker-1] info: Task completed, result type: string
+2025/08/08 22:01:47 [worker-1] info: Task task_1754661691332810000_7 completed in 6604ms
+[GIN] 2025/08/08 - 22:01:47 | 200 | 16.146955625s |       127.0.0.1 | POST     "/"
+2025/08/08 22:01:47 [worker-1] info: Processing task task_1754661691332966000_10
+2025/08/08 22:01:47 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:01:47 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:01:47 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:01:48 [worker-3] info: Task completed, result type: string
+2025/08/08 22:01:48 [worker-3] info: Task task_1754661691332706000_1 completed in 16856ms
+[GIN] 2025/08/08 - 22:01:48 | 200 | 16.860909875s |             ::1 | POST     "/"
+2025/08/08 22:01:48 [worker-2] info: Task completed, result type: string
+2025/08/08 22:01:48 [worker-2] info: Task task_1754661691332791000_6 completed in 8149ms
+[GIN] 2025/08/08 - 22:01:48 | 200 | 17.205649084s |             ::1 | POST     "/"
+2025/08/08 22:01:48 [worker-5] info: Task completed, result type: string
+2025/08/08 22:01:48 [worker-5] info: Task task_1754661691332840000_8 completed in 7665ms
+[GIN] 2025/08/08 - 22:01:48 | 200 |   17.4235145s |             ::1 | POST     "/"
+2025/08/08 22:01:54 [worker-1] info: Task completed, result type: string
+2025/08/08 22:01:54 [worker-1] info: Task task_1754661691332966000_10 completed in 6604ms
+[GIN] 2025/08/08 - 22:01:54 | 200 | 22.753255084s |       127.0.0.1 | POST     "/"
+2025/08/08 22:01:56 [worker-4] info: Task completed, result type: string
+2025/08/08 22:01:56 [worker-4] info: Task task_1754661691332908000_9 completed in 14973ms
+[GIN] 2025/08/08 - 22:01:56 | 200 |   25.1444455s |             ::1 | POST     "/"
+2025/08/08 22:02:03 [worker-4] info: Processing task task_1754661723404887000_15
+2025/08/08 22:02:03 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:03 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:03 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:02:03 [worker-5] info: Processing task task_1754661723404851000_13
+2025/08/08 22:02:03 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:03 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:03 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:03 [worker-1] info: Processing task task_1754661723404870000_14
+2025/08/08 22:02:03 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:03 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:03 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:03 [worker-2] info: Processing task task_1754661723404851000_12
+2025/08/08 22:02:03 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:03 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:03 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:03 [worker-3] info: Processing task task_1754661723404814000_11
+2025/08/08 22:02:03 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:03 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:03 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:02:10 [worker-3] info: Task completed, result type: string
+2025/08/08 22:02:10 [worker-3] info: Task task_1754661723404814000_11 completed in 7019ms
+[GIN] 2025/08/08 - 22:02:10 | 200 |  7.022077375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:10 [worker-3] info: Processing task task_1754661723404909000_16
+2025/08/08 22:02:10 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:10 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:10 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:02:11 [worker-1] info: Task completed, result type: string
+2025/08/08 22:02:11 [worker-1] info: Task task_1754661723404870000_14 completed in 8263ms
+[GIN] 2025/08/08 - 22:02:11 | 200 |  8.263515833s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:11 [worker-1] info: Processing task task_1754661723404912000_17
+2025/08/08 22:02:11 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:11 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:11 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:12 [worker-4] info: Task completed, result type: string
+2025/08/08 22:02:12 [worker-4] info: Task task_1754661723404887000_15 completed in 8629ms
+[GIN] 2025/08/08 - 22:02:12 | 200 |   8.62965375s |             ::1 | POST     "/"
+2025/08/08 22:02:12 [worker-4] info: Processing task task_1754661723404921000_18
+2025/08/08 22:02:12 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:12 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:12 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:02:13 [worker-2] info: Task completed, result type: string
+2025/08/08 22:02:13 [worker-2] info: Task task_1754661723404851000_12 completed in 9855ms
+[GIN] 2025/08/08 - 22:02:13 | 200 |  9.856028084s |             ::1 | POST     "/"
+2025/08/08 22:02:13 [worker-2] info: Processing task task_1754661723404985000_19
+2025/08/08 22:02:13 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:13 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:13 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:15 [worker-5] info: Task completed, result type: string
+2025/08/08 22:02:15 [worker-5] info: Task task_1754661723404851000_13 completed in 12175ms
+[GIN] 2025/08/08 - 22:02:15 | 200 |  12.17620275s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:15 [worker-5] info: Processing task task_1754661723405036000_20
+2025/08/08 22:02:15 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:15 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:15 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:20 [worker-3] info: Task completed, result type: string
+2025/08/08 22:02:20 [worker-3] info: Task task_1754661723404909000_16 completed in 9967ms
+[GIN] 2025/08/08 - 22:02:20 | 200 | 16.989551125s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:20 [worker-3] info: Processing task task_1754661723405045000_21
+2025/08/08 22:02:20 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:20 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:20 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:02:21 [worker-4] info: Task completed, result type: string
+2025/08/08 22:02:21 [worker-4] info: Task task_1754661723404921000_18 completed in 9519ms
+[GIN] 2025/08/08 - 22:02:21 | 200 | 18.158423416s |             ::1 | POST     "/"
+2025/08/08 22:02:21 [worker-4] info: Processing task task_1754661723405065000_22
+2025/08/08 22:02:21 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:21 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:21 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:02:22 [worker-2] info: Task completed, result type: string
+2025/08/08 22:02:22 [worker-2] info: Task task_1754661723404985000_19 completed in 8741ms
+[GIN] 2025/08/08 - 22:02:22 | 200 | 18.596523708s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:22 [worker-2] info: Processing task task_1754661723405072000_23
+2025/08/08 22:02:22 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:22 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:22 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:24 [worker-1] info: Task completed, result type: string
+2025/08/08 22:02:24 [worker-1] info: Task task_1754661723404912000_17 completed in 12897ms
+[GIN] 2025/08/08 - 22:02:24 | 200 | 21.162046042s |             ::1 | POST     "/"
+2025/08/08 22:02:24 [worker-1] info: Processing task task_1754661723405086000_24
+2025/08/08 22:02:24 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:24 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:24 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:25 [worker-5] info: Task completed, result type: string
+2025/08/08 22:02:25 [worker-5] info: Task task_1754661723405036000_20 completed in 9622ms
+[GIN] 2025/08/08 - 22:02:25 | 200 | 21.799304875s |             ::1 | POST     "/"
+2025/08/08 22:02:25 [worker-5] info: Processing task task_1754661723405146000_25
+2025/08/08 22:02:25 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:25 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:25 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:31 [worker-2] info: Task completed, result type: string
+2025/08/08 22:02:31 [worker-2] info: Task task_1754661723405072000_23 completed in 9403ms
+[GIN] 2025/08/08 - 22:02:31 | 200 | 28.000563459s |             ::1 | POST     "/"
+2025/08/08 22:02:31 [worker-2] info: Processing task task_1754661723405208000_27
+2025/08/08 22:02:31 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:31 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:31 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:32 [worker-3] info: Task completed, result type: string
+2025/08/08 22:02:32 [worker-3] info: Task task_1754661723405045000_21 completed in 11693ms
+[GIN] 2025/08/08 - 22:02:32 | 200 | 28.683967042s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:32 [worker-3] info: Processing task task_1754661723405194000_26
+2025/08/08 22:02:32 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:32 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:32 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:02:32 [worker-4] info: Task completed, result type: string
+2025/08/08 22:02:32 [worker-4] info: Task task_1754661723405065000_22 completed in 10739ms
+2025/08/08 22:02:32 [worker-4] info: Processing task task_1754661723405636000_28
+2025/08/08 22:02:32 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:32 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:32 [worker-4] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:02:32 | 200 | 28.897429292s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:33 [worker-1] info: Task completed, result type: string
+2025/08/08 22:02:33 [worker-1] info: Task task_1754661723405086000_24 completed in 8442ms
+[GIN] 2025/08/08 - 22:02:33 | 200 | 29.603592083s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:33 [worker-1] info: Processing task task_1754661723405691000_29
+2025/08/08 22:02:33 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:33 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:33 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:35 [worker-5] info: Task completed, result type: string
+2025/08/08 22:02:35 [worker-5] info: Task task_1754661723405146000_25 completed in 10391ms
+[GIN] 2025/08/08 - 22:02:35 | 200 | 32.191021625s |             ::1 | POST     "/"
+2025/08/08 22:02:35 [worker-5] info: Processing task task_1754661723405708000_30
+2025/08/08 22:02:35 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:35 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:35 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:41 [worker-1] info: Task completed, result type: string
+2025/08/08 22:02:41 [worker-1] info: Task task_1754661723405691000_29 completed in 8067ms
+[GIN] 2025/08/08 - 22:02:41 | 200 | 37.672578792s |             ::1 | POST     "/"
+2025/08/08 22:02:41 [worker-4] info: Task completed, result type: string
+2025/08/08 22:02:41 [worker-4] info: Task task_1754661723405636000_28 completed in 9441ms
+[GIN] 2025/08/08 - 22:02:41 | 200 | 38.338827708s |             ::1 | POST     "/"
+2025/08/08 22:02:43 [worker-3] info: Task completed, result type: string
+2025/08/08 22:02:43 [worker-3] info: Task task_1754661723405194000_26 completed in 11533ms
+[GIN] 2025/08/08 - 22:02:43 | 200 | 40.217599125s |             ::1 | POST     "/"
+2025/08/08 22:02:44 [worker-2] info: Task completed, result type: string
+2025/08/08 22:02:44 [worker-2] info: Task task_1754661723405208000_27 completed in 12722ms
+[GIN] 2025/08/08 - 22:02:44 | 200 | 40.722108458s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:44 [worker-5] info: Task completed, result type: string
+2025/08/08 22:02:44 [worker-5] info: Task task_1754661723405708000_30 completed in 8895ms
+[GIN] 2025/08/08 - 22:02:44 | 200 | 41.086297583s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:46 [worker-3] info: Processing task task_1754661766594200000_33
+2025/08/08 22:02:46 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:46 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:46 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:02:46 [worker-2] info: Processing task task_1754661766594227000_34
+2025/08/08 22:02:46 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:46 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:46 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:46 [worker-4] info: Processing task task_1754661766594185000_32
+2025/08/08 22:02:46 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:46 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:46 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:02:46 [worker-5] info: Processing task task_1754661766594247000_35
+2025/08/08 22:02:46 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:46 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:46 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:46 [worker-1] info: Processing task task_1754661766594148000_31
+2025/08/08 22:02:46 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:46 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:46 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:54 [worker-2] info: Task completed, result type: string
+2025/08/08 22:02:54 [worker-2] info: Task task_1754661766594227000_34 completed in 8295ms
+[GIN] 2025/08/08 - 22:02:54 | 200 |  8.297473542s |             ::1 | POST     "/"
+2025/08/08 22:02:54 [worker-2] info: Processing task task_1754661766594373000_36
+2025/08/08 22:02:54 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:54 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:54 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:02:56 [worker-4] info: Task completed, result type: string
+2025/08/08 22:02:56 [worker-4] info: Task task_1754661766594185000_32 completed in 10055ms
+[GIN] 2025/08/08 - 22:02:56 | 200 | 10.057005417s |             ::1 | POST     "/"
+2025/08/08 22:02:56 [worker-4] info: Processing task task_1754661766596378000_37
+2025/08/08 22:02:56 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:56 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:56 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:02:57 [worker-1] info: Task completed, result type: string
+2025/08/08 22:02:57 [worker-1] info: Task task_1754661766594148000_31 completed in 10800ms
+[GIN] 2025/08/08 - 22:02:57 | 200 | 10.804596375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:57 [worker-1] info: Processing task task_1754661766600285000_38
+2025/08/08 22:02:57 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:57 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:57 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:02:58 [worker-5] info: Task completed, result type: string
+2025/08/08 22:02:58 [worker-5] info: Task task_1754661766594247000_35 completed in 12205ms
+[GIN] 2025/08/08 - 22:02:58 | 200 | 12.206458375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:02:58 [worker-5] info: Processing task task_1754661766600346000_39
+2025/08/08 22:02:58 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:58 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:58 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:02:59 [worker-3] info: Task completed, result type: string
+2025/08/08 22:02:59 [worker-3] info: Task task_1754661766594200000_33 completed in 12510ms
+2025/08/08 22:02:59 [worker-3] info: Processing task task_1754661766600348000_40
+2025/08/08 22:02:59 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:02:59 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:02:59 [worker-3] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:02:59 | 200 | 12.511201875s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:01 📈 High load (95%), scaling up...
+2025/08/08 22:03:01 Worker worker-6 started (PID: 99972)
+2025/08/08 22:03:01 ✅ Spawned worker: worker-6
+2025/08/08 22:03:01 [worker-6] info: Worker worker-6 started with browser limit: 4
+2025/08/08 22:03:01 [worker-6] info: Worker worker-6 initializing...
+2025/08/08 22:03:01 [worker-6] info: Initializing browser for worker-6...
+2025/08/08 22:03:02 [worker-6] info: Browser initialized successfully
+2025/08/08 22:03:04 ✅ Worker worker-6 added to pool
+2025/08/08 22:03:04 [worker-6] info: Processing task task_1754661766600469000_42
+2025/08/08 22:03:04 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:04 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:04 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:03:06 [worker-3] info: Task completed, result type: string
+2025/08/08 22:03:06 [worker-3] info: Task task_1754661766600348000_40 completed in 7540ms
+[GIN] 2025/08/08 - 22:03:06 | 200 | 20.045572375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:06 [worker-3] info: Processing task task_1754661766600461000_41
+2025/08/08 22:03:06 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:06 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:06 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:03:07 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:07 [worker-2] info: Task task_1754661766594373000_36 completed in 12222ms
+[GIN] 2025/08/08 - 22:03:07 | 200 | 20.523399791s |             ::1 | POST     "/"
+2025/08/08 22:03:07 [worker-2] info: Processing task task_1754661766600496000_43
+2025/08/08 22:03:07 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:07 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:07 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:07 [worker-1] info: Task completed, result type: string
+2025/08/08 22:03:07 [worker-1] info: Task task_1754661766600285000_38 completed in 10465ms
+[GIN] 2025/08/08 - 22:03:07 | 200 | 21.264218833s |             ::1 | POST     "/"
+2025/08/08 22:03:07 [worker-1] info: Processing task task_1754661766600532000_44
+2025/08/08 22:03:07 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:07 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:07 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:03:08 [worker-4] info: Task completed, result type: string
+2025/08/08 22:03:08 [worker-4] info: Task task_1754661766596378000_37 completed in 12207ms
+[GIN] 2025/08/08 - 22:03:08 | 200 | 22.263431041s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:08 [worker-4] info: Processing task task_1754661766600719000_45
+2025/08/08 22:03:08 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:08 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:08 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:03:10 [worker-5] info: Task completed, result type: string
+2025/08/08 22:03:10 [worker-5] info: Task task_1754661766600346000_39 completed in 11910ms
+[GIN] 2025/08/08 - 22:03:10 | 200 | 24.111508125s |             ::1 | POST     "/"
+2025/08/08 22:03:10 [worker-5] info: Processing task task_1754661766600780000_46
+2025/08/08 22:03:10 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:10 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:10 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:03:15 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:15 [worker-2] info: Task task_1754661766600496000_43 completed in 8135ms
+[GIN] 2025/08/08 - 22:03:15 | 200 | 28.654806166s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:15 [worker-2] info: Processing task task_1754661766600836000_47
+2025/08/08 22:03:15 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:15 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:15 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:15 [worker-3] info: Task completed, result type: string
+2025/08/08 22:03:15 [worker-3] info: Task task_1754661766600461000_41 completed in 8984ms
+[GIN] 2025/08/08 - 22:03:15 | 200 | 29.066633667s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:15 [worker-3] info: Processing task task_1754661766600949000_48
+2025/08/08 22:03:15 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:15 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:15 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:03:15 [worker-6] info: Task completed, result type: string
+2025/08/08 22:03:15 [worker-6] info: Task task_1754661766600469000_42 completed in 10988ms
+[GIN] 2025/08/08 - 22:03:15 | 200 | 29.076811917s |             ::1 | POST     "/"
+2025/08/08 22:03:15 [worker-6] info: Processing task task_1754661766601033000_49
+2025/08/08 22:03:15 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:15 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:15 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:03:16 [worker-1] info: Task completed, result type: string
+2025/08/08 22:03:16 [worker-1] info: Task task_1754661766600532000_44 completed in 8923ms
+2025/08/08 22:03:16 [worker-1] info: Processing task task_1754661766601062000_50
+[GIN] 2025/08/08 - 22:03:16 | 200 | 30.187818708s |             ::1 | POST     "/"
+2025/08/08 22:03:16 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:16 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:16 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:03:19 [worker-4] info: Task completed, result type: string
+2025/08/08 22:03:19 [worker-4] info: Task task_1754661766600719000_45 completed in 10742ms
+[GIN] 2025/08/08 - 22:03:19 | 200 | 33.000903125s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:19 [worker-4] info: Processing task task_1754661766601069000_51
+2025/08/08 22:03:19 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:19 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:19 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:03:20 [worker-5] info: Task completed, result type: string
+2025/08/08 22:03:20 [worker-5] info: Task task_1754661766600780000_46 completed in 9826ms
+[GIN] 2025/08/08 - 22:03:20 | 200 | 33.939361041s |             ::1 | POST     "/"
+2025/08/08 22:03:20 [worker-5] info: Processing task task_1754661766601099000_52
+2025/08/08 22:03:20 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:20 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:20 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:03:23 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:23 [worker-2] info: Task task_1754661766600836000_47 completed in 8232ms
+[GIN] 2025/08/08 - 22:03:23 | 200 | 36.888776375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:23 [worker-2] info: Processing task task_1754661766601186000_53
+2025/08/08 22:03:23 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:23 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:23 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:24 [worker-6] info: Task completed, result type: string
+2025/08/08 22:03:24 [worker-6] info: Task task_1754661766601033000_49 completed in 9009ms
+[GIN] 2025/08/08 - 22:03:24 | 200 | 38.089014417s |             ::1 | POST     "/"
+2025/08/08 22:03:24 [worker-6] info: Processing task task_1754661766601216000_54
+2025/08/08 22:03:24 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:24 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:24 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:03:27 [worker-4] info: Task completed, result type: string
+2025/08/08 22:03:27 [worker-4] info: Task task_1754661766601069000_51 completed in 7491ms
+[GIN] 2025/08/08 - 22:03:27 | 200 | 40.492077875s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:27 [worker-4] info: Processing task task_1754661766601285000_55
+2025/08/08 22:03:27 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:27 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:27 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:03:27 [worker-3] info: Task completed, result type: string
+2025/08/08 22:03:27 [worker-3] info: Task task_1754661766600949000_48 completed in 11663ms
+[GIN] 2025/08/08 - 22:03:27 | 200 |  40.73131975s |             ::1 | POST     "/"
+2025/08/08 22:03:27 [worker-3] info: Processing task task_1754661766601311000_56
+2025/08/08 22:03:27 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:27 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:27 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:03:27 [worker-1] info: Task completed, result type: string
+2025/08/08 22:03:27 [worker-1] info: Task task_1754661766601062000_50 completed in 10785ms
+[GIN] 2025/08/08 - 22:03:27 | 200 | 40.972595416s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:27 [worker-1] info: Processing task task_1754661766601316000_57
+2025/08/08 22:03:27 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:27 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:27 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:03:31 [worker-5] info: Task completed, result type: string
+2025/08/08 22:03:31 [worker-5] info: Task task_1754661766601099000_52 completed in 10724ms
+[GIN] 2025/08/08 - 22:03:31 | 200 | 44.664368167s |             ::1 | POST     "/"
+2025/08/08 22:03:31 [worker-5] info: Processing task task_1754661766601364000_58
+2025/08/08 22:03:31 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:31 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:31 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:03:31 📈 High load (166%), scaling up...
+2025/08/08 22:03:31 Worker worker-7 started (PID: 343)
+2025/08/08 22:03:31 ✅ Spawned worker: worker-7
+2025/08/08 22:03:31 [worker-6] info: Task completed, result type: string
+2025/08/08 22:03:31 [worker-6] info: Task task_1754661766601216000_54 completed in 6756ms
+[GIN] 2025/08/08 - 22:03:31 | 200 |     44.85496s |             ::1 | POST     "/"
+2025/08/08 22:03:31 [worker-6] info: Processing task task_1754661766601388000_59
+2025/08/08 22:03:31 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:31 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:31 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:03:32 [worker-7] info: Worker worker-7 started with browser limit: 4
+2025/08/08 22:03:32 [worker-7] info: Worker worker-7 initializing...
+2025/08/08 22:03:32 [worker-7] info: Initializing browser for worker-7...
+2025/08/08 22:03:33 [worker-7] info: Browser initialized successfully
+2025/08/08 22:03:33 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:33 [worker-2] info: Task task_1754661766601186000_53 completed in 10100ms
+[GIN] 2025/08/08 - 22:03:33 | 200 | 46.993143583s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:33 [worker-2] info: Processing task task_1754661766601443000_60
+2025/08/08 22:03:33 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:33 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:33 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:34 ✅ Worker worker-7 added to pool
+2025/08/08 22:03:34 [worker-7] info: Processing task task_1754661808825054000_61
+2025/08/08 22:03:34 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:34 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:34 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:03:37 [worker-4] info: Task completed, result type: string
+2025/08/08 22:03:37 [worker-4] info: Task task_1754661766601285000_55 completed in 9940ms
+[GIN] 2025/08/08 - 22:03:37 | 200 | 50.432714791s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:37 [worker-4] info: Processing task task_1754661808825054000_62
+2025/08/08 22:03:37 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:37 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:37 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:03:38 [worker-3] info: Task completed, result type: string
+2025/08/08 22:03:38 [worker-3] info: Task task_1754661766601311000_56 completed in 11222ms
+2025/08/08 22:03:38 [worker-3] info: Processing task task_1754661808825146000_63
+2025/08/08 22:03:38 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:38 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:38 [worker-3] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:03:38 | 200 | 51.953542375s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:40 [worker-1] info: Task completed, result type: string
+2025/08/08 22:03:40 [worker-1] info: Task task_1754661766601316000_57 completed in 12895ms
+[GIN] 2025/08/08 - 22:03:40 | 200 | 53.871330125s |             ::1 | POST     "/"
+2025/08/08 22:03:40 [worker-1] info: Processing task task_1754661808825150000_64
+2025/08/08 22:03:40 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:40 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:40 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:03:41 [worker-5] info: Task completed, result type: string
+2025/08/08 22:03:41 [worker-5] info: Task task_1754661766601364000_58 completed in 9807ms
+[GIN] 2025/08/08 - 22:03:41 | 200 |     54.47468s |             ::1 | POST     "/"
+2025/08/08 22:03:41 [worker-5] info: Processing task task_1754661808825157000_65
+2025/08/08 22:03:41 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:41 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:41 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:03:43 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:43 [worker-2] info: Task task_1754661766601443000_60 completed in 9691ms
+[GIN] 2025/08/08 - 22:03:43 | 200 | 56.686231542s |             ::1 | POST     "/"
+2025/08/08 22:03:43 [worker-2] info: Processing task task_1754661808825157000_66
+2025/08/08 22:03:43 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:43 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:43 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:45 [worker-7] info: Task completed, result type: string
+2025/08/08 22:03:45 [worker-7] info: Task task_1754661808825054000_61 completed in 10890ms
+[GIN] 2025/08/08 - 22:03:45 | 200 | 16.458220792s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:45 [worker-7] info: Processing task task_1754661808825174000_68
+2025/08/08 22:03:45 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:45 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:45 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:03:48 [worker-3] info: Task completed, result type: string
+2025/08/08 22:03:48 [worker-3] info: Task task_1754661808825146000_63 completed in 9701ms
+[GIN] 2025/08/08 - 22:03:48 | 200 |   19.4309705s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:48 [worker-3] info: Processing task task_1754661808825165000_67
+2025/08/08 22:03:48 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:48 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:48 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:03:49 [worker-6] info: Task completed, result type: string
+2025/08/08 22:03:49 [worker-6] info: Task task_1754661766601388000_59 completed in 18369ms
+2025/08/08 22:03:49 [worker-6] info: Processing task task_1754661808825177000_69
+2025/08/08 22:03:49 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:49 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:49 [worker-6] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:03:49 | 200 |          1m3s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:50 [worker-4] info: Task completed, result type: string
+2025/08/08 22:03:50 [worker-4] info: Task task_1754661808825054000_62 completed in 13913ms
+2025/08/08 22:03:50 [worker-4] info: Processing task task_1754661808825193000_70
+2025/08/08 22:03:50 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:50 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:50 [worker-4] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:03:50 | 200 |  22.12313525s |             ::1 | POST     "/"
+2025/08/08 22:03:51 [worker-5] info: Task completed, result type: string
+2025/08/08 22:03:51 [worker-5] info: Task task_1754661808825157000_65 completed in 10712ms
+[GIN] 2025/08/08 - 22:03:51 | 200 | 22.963870416s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:51 [worker-5] info: Processing task task_1754661808825206000_71
+2025/08/08 22:03:51 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:51 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:51 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:03:52 [worker-1] info: Task completed, result type: string
+2025/08/08 22:03:52 [worker-1] info: Task task_1754661808825150000_64 completed in 11680ms
+2025/08/08 22:03:52 [worker-1] info: Processing task task_1754661808825226000_72
+2025/08/08 22:03:52 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:52 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:52 [worker-1] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:03:52 | 200 | 23.338328083s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:52 [worker-2] info: Task completed, result type: string
+2025/08/08 22:03:52 [worker-2] info: Task task_1754661808825157000_66 completed in 9546ms
+[GIN] 2025/08/08 - 22:03:52 | 200 |  24.00912975s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:52 [worker-2] info: Processing task task_1754661808825228000_73
+2025/08/08 22:03:52 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:52 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:52 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:03:56 [worker-7] info: Task completed, result type: string
+2025/08/08 22:03:56 [worker-7] info: Task task_1754661808825174000_68 completed in 11077ms
+[GIN] 2025/08/08 - 22:03:56 | 200 | 27.535456833s |             ::1 | POST     "/"
+2025/08/08 22:03:56 [worker-7] info: Processing task task_1754661808825246000_74
+2025/08/08 22:03:56 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:56 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:56 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:03:59 [worker-6] info: Task completed, result type: string
+2025/08/08 22:03:59 [worker-6] info: Task task_1754661808825177000_69 completed in 9706ms
+[GIN] 2025/08/08 - 22:03:59 | 200 | 30.709761708s |       127.0.0.1 | POST     "/"
+2025/08/08 22:03:59 [worker-6] info: Processing task task_1754661808825263000_75
+2025/08/08 22:03:59 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:03:59 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:03:59 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:04:00 [worker-4] info: Task completed, result type: string
+2025/08/08 22:04:00 [worker-4] info: Task task_1754661808825193000_70 completed in 9859ms
+[GIN] 2025/08/08 - 22:04:00 | 200 | 31.983795334s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:00 [worker-4] info: Processing task task_1754661808825278000_76
+2025/08/08 22:04:00 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:00 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:00 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:04:01 📈 High load (82%), scaling up...
+2025/08/08 22:04:01 Worker worker-8 started (PID: 666)
+2025/08/08 22:04:01 ✅ Spawned worker: worker-8
+2025/08/08 22:04:01 [worker-3] info: Task completed, result type: string
+2025/08/08 22:04:01 [worker-3] info: Task task_1754661808825165000_67 completed in 13178ms
+[GIN] 2025/08/08 - 22:04:01 | 200 |    32.609461s |             ::1 | POST     "/"
+2025/08/08 22:04:01 [worker-3] info: Processing task task_1754661808825296000_77
+2025/08/08 22:04:01 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:01 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:01 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:04:01 [worker-8] info: Worker worker-8 started with browser limit: 4
+2025/08/08 22:04:01 [worker-8] info: Worker worker-8 initializing...
+2025/08/08 22:04:01 [worker-8] info: Initializing browser for worker-8...
+2025/08/08 22:04:02 [worker-8] info: Browser initialized successfully
+2025/08/08 22:04:03 [worker-5] info: Task completed, result type: string
+2025/08/08 22:04:03 [worker-5] info: Task task_1754661808825206000_71 completed in 12173ms
+[GIN] 2025/08/08 - 22:04:03 | 200 | 35.137776667s |             ::1 | POST     "/"
+2025/08/08 22:04:03 [worker-5] info: Processing task task_1754661808825307000_78
+2025/08/08 22:04:03 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:03 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:03 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:04:04 ✅ Worker worker-8 added to pool
+2025/08/08 22:04:04 [worker-8] info: Processing task task_1754661808825314000_79
+2025/08/08 22:04:04 [worker-8] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:04 [worker-8] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:04 [worker-8] info: Calling solveTurnstileMin...
+2025/08/08 22:04:06 [worker-1] info: Task completed, result type: string
+2025/08/08 22:04:06 [worker-1] info: Task task_1754661808825226000_72 completed in 13979ms
+[GIN] 2025/08/08 - 22:04:06 | 200 |   37.3176565s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:06 [worker-1] info: Processing task task_1754661808825320000_81
+2025/08/08 22:04:06 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:06 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:06 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:04:06 [worker-2] info: Task completed, result type: string
+2025/08/08 22:04:06 [worker-2] info: Task task_1754661808825228000_73 completed in 13683ms
+[GIN] 2025/08/08 - 22:04:06 | 200 | 37.692996875s |             ::1 | POST     "/"
+2025/08/08 22:04:06 [worker-2] info: Processing task task_1754661808825319000_80
+2025/08/08 22:04:06 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:06 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:06 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:04:09 [worker-6] info: Task completed, result type: string
+2025/08/08 22:04:09 [worker-6] info: Task task_1754661808825263000_75 completed in 10432ms
+[GIN] 2025/08/08 - 22:04:09 | 200 |   41.1439005s |             ::1 | POST     "/"
+2025/08/08 22:04:09 [worker-6] info: Processing task task_1754661808825328000_82
+2025/08/08 22:04:09 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:09 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:09 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:04:09 [worker-7] info: Task completed, result type: string
+2025/08/08 22:04:09 [worker-7] info: Task task_1754661808825246000_74 completed in 13636ms
+[GIN] 2025/08/08 - 22:04:09 | 200 | 41.172180666s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:09 [worker-7] info: Processing task task_1754661808825338000_84
+2025/08/08 22:04:09 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:09 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:09 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:04:14 [worker-3] info: Task completed, result type: string
+2025/08/08 22:04:14 [worker-3] info: Task task_1754661808825296000_77 completed in 12804ms
+2025/08/08 22:04:14 [worker-3] info: Processing task task_1754661808825337000_83
+2025/08/08 22:04:14 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:14 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:14 [worker-3] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:04:14 | 200 | 45.413942917s |             ::1 | POST     "/"
+2025/08/08 22:04:14 [worker-4] info: Task completed, result type: string
+2025/08/08 22:04:14 [worker-4] info: Task task_1754661808825278000_76 completed in 13509ms
+[GIN] 2025/08/08 - 22:04:14 | 200 |   45.4938655s |             ::1 | POST     "/"
+2025/08/08 22:04:14 [worker-4] info: Processing task task_1754661808825360000_85
+2025/08/08 22:04:14 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:14 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:14 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:04:16 [worker-5] info: Task completed, result type: string
+2025/08/08 22:04:16 [worker-5] info: Task task_1754661808825307000_78 completed in 12690ms
+[GIN] 2025/08/08 - 22:04:16 | 200 | 47.827766958s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:16 [worker-5] info: Processing task task_1754661808825368000_86
+2025/08/08 22:04:16 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:16 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:16 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:04:17 [worker-2] info: Task completed, result type: string
+2025/08/08 22:04:17 [worker-2] info: Task task_1754661808825319000_80 completed in 10830ms
+[GIN] 2025/08/08 - 22:04:17 | 200 | 48.523815625s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:17 [worker-2] info: Processing task task_1754661808825368000_87
+2025/08/08 22:04:17 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:17 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:17 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:04:17 [worker-1] info: Task completed, result type: string
+2025/08/08 22:04:17 [worker-1] info: Task task_1754661808825320000_81 completed in 11700ms
+[GIN] 2025/08/08 - 22:04:17 | 200 | 49.019769708s |             ::1 | POST     "/"
+2025/08/08 22:04:17 [worker-1] info: Processing task task_1754661808825369000_88
+2025/08/08 22:04:17 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:17 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:17 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:04:18 [worker-8] info: Task completed, result type: string
+2025/08/08 22:04:18 [worker-8] info: Task task_1754661808825314000_79 completed in 14212ms
+[GIN] 2025/08/08 - 22:04:18 | 200 | 49.803963958s |             ::1 | POST     "/"
+2025/08/08 22:04:18 [worker-8] info: Processing task task_1754661808825388000_89
+2025/08/08 22:04:18 [worker-8] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:18 [worker-8] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:18 [worker-8] info: Calling solveTurnstileMin...
+2025/08/08 22:04:20 [worker-6] info: Task completed, result type: string
+2025/08/08 22:04:20 [worker-6] info: Task task_1754661808825328000_82 completed in 10362ms
+[GIN] 2025/08/08 - 22:04:20 | 200 | 51.505951583s |             ::1 | POST     "/"
+2025/08/08 22:04:20 [worker-6] info: Processing task task_1754661808825389000_90
+2025/08/08 22:04:20 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:20 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:20 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:04:22 [worker-7] info: Task completed, result type: string
+2025/08/08 22:04:22 [worker-7] info: Task task_1754661808825338000_84 completed in 12068ms
+2025/08/08 22:04:22 [worker-7] info: Processing task task_1754661808825390000_91
+[GIN] 2025/08/08 - 22:04:22 | 200 | 53.240894875s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:22 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:22 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:22 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:04:27 [worker-3] info: Task completed, result type: string
+2025/08/08 22:04:27 [worker-3] info: Task task_1754661808825337000_83 completed in 12921ms
+[GIN] 2025/08/08 - 22:04:27 | 200 | 58.336963916s |             ::1 | POST     "/"
+2025/08/08 22:04:27 [worker-3] info: Processing task task_1754661808825393000_92
+2025/08/08 22:04:27 [worker-3] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:27 [worker-3] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:27 [worker-3] info: Calling solveTurnstileMin...
+2025/08/08 22:04:27 [worker-4] info: Task completed, result type: string
+2025/08/08 22:04:27 [worker-4] info: Task task_1754661808825360000_85 completed in 12901ms
+[GIN] 2025/08/08 - 22:04:27 | 200 | 58.395393667s |             ::1 | POST     "/"
+2025/08/08 22:04:27 [worker-4] info: Processing task task_1754661808825397000_93
+2025/08/08 22:04:27 [worker-4] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:27 [worker-4] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:27 [worker-4] info: Calling solveTurnstileMin...
+2025/08/08 22:04:27 [worker-5] info: Task completed, result type: string
+2025/08/08 22:04:27 [worker-5] info: Task task_1754661808825368000_86 completed in 11322ms
+[GIN] 2025/08/08 - 22:04:27 | 200 | 59.151078792s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:27 [worker-5] info: Processing task task_1754661808825408000_94
+2025/08/08 22:04:27 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:27 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:27 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:04:28 [worker-2] info: Task completed, result type: string
+2025/08/08 22:04:28 [worker-2] info: Task task_1754661808825368000_87 completed in 11640ms
+[GIN] 2025/08/08 - 22:04:28 | 200 |          1m0s |             ::1 | POST     "/"
+2025/08/08 22:04:28 [worker-2] info: Processing task task_1754661808825438000_95
+2025/08/08 22:04:28 [worker-2] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:28 [worker-2] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:28 [worker-2] info: Calling solveTurnstileMin...
+2025/08/08 22:04:29 [worker-1] info: Task completed, result type: string
+2025/08/08 22:04:29 [worker-1] info: Task task_1754661808825369000_88 completed in 11290ms
+[GIN] 2025/08/08 - 22:04:29 | 200 |          1m0s |             ::1 | POST     "/"
+2025/08/08 22:04:29 [worker-1] info: Processing task task_1754661808825451000_96
+2025/08/08 22:04:29 [worker-1] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:29 [worker-1] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:29 [worker-1] info: Calling solveTurnstileMin...
+2025/08/08 22:04:29 [worker-8] info: Task completed, result type: string
+2025/08/08 22:04:29 [worker-8] info: Task task_1754661808825388000_89 completed in 10924ms
+2025/08/08 22:04:29 [worker-8] info: Processing task task_1754661808825462000_97
+2025/08/08 22:04:29 [worker-8] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:29 [worker-8] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:29 [worker-8] info: Calling solveTurnstileMin...
+[GIN] 2025/08/08 - 22:04:29 | 200 |          1m0s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:31 📉 Low load (6%), scaling down...
+2025/08/08 22:04:32 [worker-7] info: Task completed, result type: string
+2025/08/08 22:04:32 [worker-7] info: Task task_1754661808825390000_91 completed in 10511ms
+[GIN] 2025/08/08 - 22:04:32 | 200 |          1m3s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:32 [worker-7] info: Processing task task_1754661808825474000_98
+2025/08/08 22:04:32 [worker-7] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:32 [worker-7] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:32 [worker-7] info: Calling solveTurnstileMin...
+2025/08/08 22:04:33 [worker-6] info: Task completed, result type: string
+2025/08/08 22:04:33 [worker-6] info: Task task_1754661808825389000_90 completed in 12772ms
+[GIN] 2025/08/08 - 22:04:33 | 200 |          1m4s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:33 [worker-6] info: Processing task task_1754661808825543000_99
+2025/08/08 22:04:33 [worker-6] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:33 [worker-6] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:33 [worker-6] info: Calling solveTurnstileMin...
+2025/08/08 22:04:36 [worker-5] info: Task completed, result type: string
+2025/08/08 22:04:36 [worker-5] info: Task task_1754661808825408000_94 completed in 8533ms
+[GIN] 2025/08/08 - 22:04:36 | 200 |          1m7s |             ::1 | POST     "/"
+2025/08/08 22:04:36 [worker-5] info: Processing task task_1754661808825614000_100
+2025/08/08 22:04:36 [worker-5] info: Processing task with mode: turnstile-min, url: https://irys.xyz/faucet, siteKey: 0x4AAAAAAA6vnrvBCtS4FAl-
+2025/08/08 22:04:36 [worker-5] info: Executing turnstile-min mode for https://irys.xyz/faucet
+2025/08/08 22:04:36 [worker-5] info: Calling solveTurnstileMin...
+2025/08/08 22:04:37 [worker-3] info: Task completed, result type: string
+2025/08/08 22:04:37 [worker-3] info: Task task_1754661808825393000_92 completed in 10666ms
+[GIN] 2025/08/08 - 22:04:37 | 200 |          1m9s |             ::1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:39 | 200 |   14.627209ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:39 | 200 |    4.021125ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:39 | 200 |      13.831ms |             ::1 | GET      "/api/performance"
+2025/08/08 22:04:40 [worker-4] info: Task completed, result type: string
+2025/08/08 22:04:40 [worker-4] info: Task task_1754661808825397000_93 completed in 12834ms
+[GIN] 2025/08/08 - 22:04:40 | 200 |         1m11s |       127.0.0.1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:40 | 200 |    9.353625ms |             ::1 | GET      "/api/time-series"
+2025/08/08 22:04:40 [worker-1] info: Task completed, result type: string
+2025/08/08 22:04:40 [worker-1] info: Task task_1754661808825451000_96 completed in 11709ms
+[GIN] 2025/08/08 - 22:04:40 | 200 |         1m12s |       127.0.0.1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:40 | 200 |      70.042µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:40 | 200 |   10.242083ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:41 | 304 |   39.520584ms |             ::1 | GET      "/monitor/"
+[GIN] 2025/08/08 - 22:04:41 | 200 |         3m34s |             ::1 | GET      "/ws"
+2025/08/08 22:04:42 [worker-2] info: Task completed, result type: string
+2025/08/08 22:04:42 [worker-2] info: Task task_1754661808825438000_95 completed in 13357ms
+[GIN] 2025/08/08 - 22:04:42 | 200 |         1m13s |       127.0.0.1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:43 | 200 |      45.916µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:43 | 200 |     267.708µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:43 | 200 |      22.334µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:45 | 200 |    1.615667ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:45 | 200 |      56.417µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:45 | 200 |     3.25675ms |             ::1 | GET      "/api/performance"
+2025/08/08 22:04:45 [worker-6] info: Task completed, result type: string
+2025/08/08 22:04:45 [worker-6] info: Task task_1754661808825543000_99 completed in 12653ms
+[GIN] 2025/08/08 - 22:04:45 | 200 |         1m16s |       127.0.0.1 | POST     "/"
+2025/08/08 22:04:45 [worker-7] info: Task completed, result type: string
+2025/08/08 22:04:45 [worker-7] info: Task task_1754661808825474000_98 completed in 13253ms
+[GIN] 2025/08/08 - 22:04:45 | 200 |         1m17s |             ::1 | POST     "/"
+2025/08/08 22:04:46 [worker-8] info: Task completed, result type: string
+2025/08/08 22:04:46 [worker-8] info: Task task_1754661808825462000_97 completed in 17039ms
+[GIN] 2025/08/08 - 22:04:46 | 200 |         1m17s |             ::1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:47 | 200 |      49.208µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:47 | 200 |       9.375µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:47 | 200 |       14.25µs |             ::1 | GET      "/api/recent-requests"
+2025/08/08 22:04:49 [worker-5] info: Task completed, result type: string
+2025/08/08 22:04:49 [worker-5] info: Task task_1754661808825614000_100 completed in 12744ms
+[GIN] 2025/08/08 - 22:04:49 | 200 |         1m20s |             ::1 | POST     "/"
+[GIN] 2025/08/08 - 22:04:49 | 200 |      31.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:49 | 200 |      35.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:49 | 200 |      65.667µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:51 | 200 |      12.416µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:51 | 200 |      20.208µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:51 | 200 |      12.416µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:53 | 200 |     322.083µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:53 | 200 |          96µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:53 | 200 |      85.208µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:55 | 200 |      27.541µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:55 | 200 |       6.792µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:55 | 200 |       6.375µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:57 | 200 |      18.209µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:57 | 200 |       3.333µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:57 | 200 |     158.334µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:04:59 | 200 |      33.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:04:59 | 200 |      53.542µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:04:59 | 200 |     102.375µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:01 | 200 |          32µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:01 | 200 |       8.708µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:01 | 200 |          18µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:03 | 200 |      42.084µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:03 | 200 |      14.667µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:03 | 200 |      63.458µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:05 | 200 |      32.709µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:05 | 200 |      13.667µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:05 | 200 |      14.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:07 | 200 |      65.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:07 | 200 |        19.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:07 | 200 |      54.584µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:09 | 200 |      69.208µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:09 | 200 |      76.542µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:09 | 200 |       26.75µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:11 | 200 |      28.125µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:11 | 200 |         5.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:11 | 200 |       7.458µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:05:13 | 200 |      55.208µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:05:13 | 200 |      43.709µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:05:13 | 200 |         4.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:13:47 | 200 |    1.391125ms |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:14:14 | 200 |   13.730875ms |             ::1 | GET      "/api/recent-requests"
+2025/08/08 22:17:45 [worker-4] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-3] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-7] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-5] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-8] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-6] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-2] info: Received SIGTERM, shutting down...
+2025/08/08 22:17:45 [worker-1] info: Received SIGTERM, shutting down...
+[GIN] 2025/08/08 - 22:18:24 | 200 |     188.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      48.958µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      56.791µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      71.625µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      35.791µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      33.083µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |       6.042µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |         5.5µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      49.875µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      56.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      26.958µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      23.792µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      17.417µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |       5.416µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |       8.417µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      22.459µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |       7.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      36.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      84.792µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      10.625µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |      39.875µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:24 | 200 |    1.035958ms |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:24 | 200 |    1.237458ms |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:24 | 200 |    20.98825ms |             ::1 | GET      "/monitor/"
+[GIN] 2025/08/08 - 22:18:26 | 200 |      26.833µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:26 | 200 |       5.292µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:26 | 200 |      20.333µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:28 | 200 |      73.125µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:28 | 200 |      97.917µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:28 | 200 |      92.708µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:30 | 200 |      69.541µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:30 | 200 |       6.959µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:30 | 200 |       7.959µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:32 | 200 |      17.791µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:32 | 200 |     144.667µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:32 | 200 |          11µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:34 | 200 |      76.542µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:34 | 200 |      20.459µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:34 | 200 |        46.5µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:36 | 200 |      13.625µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:36 | 200 |     400.709µs |             ::1 | GET      "/api/performance"
+[GIN] 2025/08/08 - 22:18:36 | 200 |      20.541µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:38 | 200 |      26.458µs |             ::1 | GET      "/api/recent-requests"
+[GIN] 2025/08/08 - 22:18:38 | 200 |      37.583µs |             ::1 | GET      "/api/time-series"
+[GIN] 2025/08/08 - 22:18:38 | 200 |      41.667µs |             ::1 | GET      "/api/performance"
+signal: killed
